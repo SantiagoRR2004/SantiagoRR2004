@@ -41,7 +41,7 @@ jobs:
             N_REPO=$(( N_REPO < 100 ? N_REPO : 100 ))
 
             while read -r id username count email; do
-                if (( RANDOM % N_REPO < count )); then
+                if (( RANDOM % N_REPO < count + 1 )); then
                     MESSAGE+=$'\nCo-authored-by: '"$username <$email>"
                 fi
             done < <(jq -r 'to_entries[] | "\(.key) \(.value.username) \(.value.count) \(.value.emailAddress)"' collaborators.json)
