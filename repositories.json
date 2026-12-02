@@ -6,8 +6,8 @@
     "userIssues": 0,
     "pullRequests": 1,
     "userPullRequests": 1,
-    "commits": 1996,
-    "userCommits": 1196,
+    "commits": 1997,
+    "userCommits": 1197,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -1120,11 +1120,11 @@
     "userIssues": 0,
     "pullRequests": 9,
     "userPullRequests": 3,
-    "commits": 272,
+    "commits": 270,
     "userCommits": 38,
     "languages": {
-      "CSV": 152108,
-      "JSON": 102148,
+      "CSV": 152900,
+      "JSON": 102570,
       "Python": 11041,
       "Pip Requirements": 26
     },
@@ -1258,6 +1258,23 @@
       "146563007": "AdanAgr"
     }
   },
+  "https://github.com/SantiagoRR2004/GOTY": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 5,
+    "userIssues": 5,
+    "pullRequests": 6,
+    "userPullRequests": 6,
+    "commits": 33,
+    "userCommits": 28,
+    "languages": {
+      "Python": 7102,
+      "HTML": 7016
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
   "https://github.com/Sergiooo0/SIEX-CLIPS": {
     "stars": 0,
     "forks": 0,
@@ -1295,23 +1312,6 @@
       "65916846": "actions-user",
       "53957795": "chase-manning",
       "40212940": "da1pi2"
-    }
-  },
-  "https://github.com/SantiagoRR2004/GOTY": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 5,
-    "userIssues": 5,
-    "pullRequests": 5,
-    "userPullRequests": 5,
-    "commits": 29,
-    "userCommits": 25,
-    "languages": {
-      "Python": 7135,
-      "HTML": 7016
-    },
-    "contributors": {
-      "65916846": "actions-user"
     }
   },
   "https://github.com/SantiagoRR2004/MD-Combinations": {
@@ -1620,10 +1620,11 @@
     "userIssues": 0,
     "pullRequests": 4,
     "userPullRequests": 4,
-    "commits": 6,
+    "commits": 7,
     "userCommits": 5,
     "languages": {},
     "contributors": {
+      "159004221": "AdrielRC05",
       "73223067": "susoferreira"
     }
   },
@@ -1739,16 +1740,16 @@
   },
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6062,
-    "forks": 3629,
+    "forks": 3630,
     "issues": 856,
     "userIssues": 2,
-    "pullRequests": 11475,
+    "pullRequests": 11483,
     "userPullRequests": 1,
-    "commits": 29188,
+    "commits": 29195,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 36357822,
-      "JavaScript": 1705038,
+      "TypeScript": 36369708,
+      "JavaScript": 1745326,
       "Python": 1109,
       "HTML": 1063,
       "CSS": 351,
