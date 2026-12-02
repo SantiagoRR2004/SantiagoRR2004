@@ -6,8 +6,8 @@
     "userIssues": 0,
     "pullRequests": 1,
     "userPullRequests": 1,
-    "commits": 1997,
-    "userCommits": 1197,
+    "commits": 1998,
+    "userCommits": 1198,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -1096,6 +1096,32 @@
       "116091929": "usbt0p"
     }
   },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 13,
+    "userPullRequests": 13,
+    "commits": 276,
+    "userCommits": 41,
+    "languages": {
+      "CSV": 153687,
+      "JSON": 102934,
+      "Python": 11145,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "965090": "Nephyrin",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
   "https://github.com/SantiagoRR2004/BackgroundChanger": {
     "stars": 0,
     "forks": 0,
@@ -1111,30 +1137,6 @@
     },
     "contributors": {
       "65916846": "actions-user"
-    }
-  },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 9,
-    "userPullRequests": 3,
-    "commits": 270,
-    "userCommits": 38,
-    "languages": {
-      "CSV": 152900,
-      "JSON": 102570,
-      "Python": 11041,
-      "Pip Requirements": 26
-    },
-    "contributors": {
-      "965090": "Nephyrin",
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "90837": "bgilmore",
-      "41898282": "github-actions[bot]",
-      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/APAU_II-FineTuning": {
@@ -1618,8 +1620,8 @@
     "forks": 0,
     "issues": 0,
     "userIssues": 0,
-    "pullRequests": 4,
-    "userPullRequests": 4,
+    "pullRequests": 5,
+    "userPullRequests": 5,
     "commits": 7,
     "userCommits": 5,
     "languages": {},
@@ -1739,17 +1741,17 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6062,
-    "forks": 3630,
+    "stars": 6063,
+    "forks": 3631,
     "issues": 856,
     "userIssues": 2,
-    "pullRequests": 11483,
+    "pullRequests": 11491,
     "userPullRequests": 1,
-    "commits": 29195,
+    "commits": 29207,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 36369708,
-      "JavaScript": 1745326,
+      "TypeScript": 36451184,
+      "JavaScript": 1748132,
       "Python": 1109,
       "HTML": 1063,
       "CSS": 351,
@@ -1866,7 +1868,6 @@
       "943031": "Jakilutra",
       "25420320": "JavaIsTheWorst",
       "2058763": "Jay2645",
-      "52036765": "Jerick120",
       "105767997": "Jimmy-Hendrix",
       "3244216": "Joimer",
       "34197615": "Kaiepi",
@@ -2063,6 +2064,7 @@
       "51528076": "sbdh11",
       "117249": "scheibo",
       "9142425": "scoopapa",
+      "29054302": "semihyagli",
       "92229600": "sexy90gxebattlefactoryplayer",
       "11814486": "shanghaii",
       "30420527": "shrianshChari",
