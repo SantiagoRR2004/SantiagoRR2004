@@ -4,10 +4,10 @@
     "forks": 2,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 1,
-    "userPullRequests": 1,
-    "commits": 2001,
-    "userCommits": 1201,
+    "pullRequests": 2,
+    "userPullRequests": 2,
+    "commits": 2004,
+    "userCommits": 1204,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -1018,13 +1018,13 @@
     "forks": 0,
     "issues": 1,
     "userIssues": 1,
-    "pullRequests": 15,
-    "userPullRequests": 15,
-    "commits": 280,
-    "userCommits": 43,
+    "pullRequests": 16,
+    "userPullRequests": 16,
+    "commits": 284,
+    "userCommits": 45,
     "languages": {
-      "CSV": 154470,
-      "JSON": 103786,
+      "CSV": 155259,
+      "JSON": 104662,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -1161,34 +1161,18 @@
       "116091929": "usbt0p"
     }
   },
-  "https://github.com/SantiagoRR2004/SantiagoRR2004.github.io": {
-    "stars": 0,
-    "forks": 1,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 0,
-    "userPullRequests": 0,
-    "commits": 36,
-    "userCommits": 36,
-    "languages": {
-      "JavaScript": 39146,
-      "HTML": 852,
-      "robots.txt": 25
-    },
-    "contributors": {}
-  },
   "https://github.com/SantiagoRR2004/LeagueOfLegends": {
     "stars": 0,
     "forks": 0,
-    "issues": 5,
-    "userIssues": 0,
-    "pullRequests": 1,
-    "userPullRequests": 1,
-    "commits": 54,
-    "userCommits": 35,
+    "issues": 8,
+    "userIssues": 1,
+    "pullRequests": 2,
+    "userPullRequests": 2,
+    "commits": 52,
+    "userCommits": 36,
     "languages": {
-      "CSV": 111903,
-      "Python": 24663
+      "CSV": 113946,
+      "Python": 25128
     },
     "contributors": {
       "136504194": "AlexFM9",
@@ -1207,6 +1191,22 @@
       "73223067": "susoferreira",
       "148789530": "tomasrial46"
     }
+  },
+  "https://github.com/SantiagoRR2004/SantiagoRR2004.github.io": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 36,
+    "userCommits": 36,
+    "languages": {
+      "JavaScript": 39146,
+      "HTML": 852,
+      "robots.txt": 25
+    },
+    "contributors": {}
   },
   "https://github.com/SantiagoRR2004/Hackathon": {
     "stars": 0,
@@ -1742,11 +1742,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6065,
-    "forks": 3631,
-    "issues": 856,
+    "stars": 6069,
+    "forks": 3632,
+    "issues": 857,
     "userIssues": 2,
-    "pullRequests": 11501,
+    "pullRequests": 11506,
     "userPullRequests": 1,
     "commits": 29224,
     "userCommits": 1,
@@ -2102,7 +2102,7 @@
     }
   },
   "https://github.com/PocketDecks/pokemon-tcg-pocket-cards": {
-    "stars": 143,
+    "stars": 144,
     "forks": 16,
     "issues": 10,
     "userIssues": 1,
@@ -2140,7 +2140,7 @@
     }
   },
   "https://github.com/marcelpanse/tcg-pocket-collection-tracker": {
-    "stars": 162,
+    "stars": 161,
     "forks": 50,
     "issues": 290,
     "userIssues": 1,
