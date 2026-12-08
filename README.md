@@ -16,13 +16,13 @@
 
 | <img width="1000"><br><p align="center">Language | <img width="1000" height="1"><br><p align="center">Bytes | <img width="1000" height="1"><br><p align="center">Percentage |
 |:----------|:----------:|----------:|
-| [TypeScript](https://github.com/search?q=user:SantiagoRR2004+language:TypeScript) | 35.8 MB | 61.93% |
+| [TypeScript](https://github.com/search?q=user:SantiagoRR2004+language:TypeScript) | 35.8 MB | 61.92% |
 | [HTML](https://github.com/search?q=user:SantiagoRR2004+language:HTML) | 7.8 MB | 13.49% |
 | [Python](https://github.com/search?q=user:SantiagoRR2004+language:Python) | 6.7 MB | 11.57% |
 | [PlantUML](https://github.com/search?q=user:SantiagoRR2004+language:PlantUML) | 2.8 MB | 4.90% |
 | [JavaScript](https://github.com/search?q=user:SantiagoRR2004+language:JavaScript) | 1.8 MB | 3.13% |
 | [JSON](https://github.com/search?q=user:SantiagoRR2004+language:JSON) | 813.1 kB | 1.37% |
-| [CSV](https://github.com/search?q=user:SantiagoRR2004+language:CSV) | 538.4 kB | 0.91% |
+| [CSV](https://github.com/search?q=user:SantiagoRR2004+language:CSV) | 539.2 kB | 0.91% |
 | [Java](https://github.com/search?q=user:SantiagoRR2004+language:Java) | 444.7 kB | 0.75% |
 | [Jupyter Notebook](https://github.com/search?q=user:SantiagoRR2004+language:"Jupyter+Notebook") | 440.3 kB | 0.74% |
 | [ASL](https://github.com/search?q=user:SantiagoRR2004+language:ASL) | 119.8 kB | 0.20% |
@@ -57,7 +57,7 @@
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1207 |
+| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1208 |
 | [Pokemon-Thesis](https://github.com/SantiagoRR2004/Pokemon-Thesis) | 448 |
 | [Pokemon](https://github.com/SantiagoRR2004/Pokemon) | 359 |
 | [LucachuTW/IS-Grupo301](https://github.com/LucachuTW/IS-Grupo301) | 182 |
@@ -74,7 +74,7 @@
 | [santipvz/PRO_I-Chatbot](https://github.com/santipvz/PRO_I-Chatbot) | 91 |
 | [ABIA-RubiksCube](https://github.com/SantiagoRR2004/ABIA-RubiksCube) | 85 |
 | [PIC-Python](https://github.com/SantiagoRR2004/PIC-Python) | 82 |
-| [LinkedinScraper](https://github.com/SantiagoRR2004/LinkedinScraper) | 78 |
+| [LinkedinScraper](https://github.com/SantiagoRR2004/LinkedinScraper) | 80 |
 | [PLN](https://github.com/SantiagoRR2004/PLN) | 74 |
 | [WSEM](https://github.com/SantiagoRR2004/WSEM) | 74 |
 | [English-IrregularVerbs](https://github.com/SantiagoRR2004/English-IrregularVerbs) | 71 |
@@ -87,13 +87,13 @@
 | [SIRE-Ada](https://github.com/SantiagoRR2004/SIRE-Ada) | 60 |
 | [pythocron](https://github.com/SantiagoRR2004/pythocron) | 50 |
 | [GRIA-Optativas](https://github.com/SantiagoRR2004/GRIA-Optativas) | 48 |
+| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 48 |
 | [SIEX-CBR](https://github.com/SantiagoRR2004/SIEX-CBR) | 47 |
-| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 47 |
 | [SIRE-Lustre](https://github.com/SantiagoRR2004/SIRE-Lustre) | 45 |
+| [MITEX-Steam](https://github.com/SantiagoRR2004/MITEX-Steam) | 43 |
 | [SIEX-RAG](https://github.com/SantiagoRR2004/SIEX-RAG) | 42 |
 | [ALF-Chusco](https://github.com/SantiagoRR2004/ALF-Chusco) | 41 |
 | [APS-WiFiSniffer](https://github.com/SantiagoRR2004/APS-WiFiSniffer) | 41 |
-| [MITEX-Steam](https://github.com/SantiagoRR2004/MITEX-Steam) | 41 |
 | [BackgroundChanger](https://github.com/SantiagoRR2004/BackgroundChanger) | 38 |
 | [APAU_II-FineTuning](https://github.com/SantiagoRR2004/APAU_II-FineTuning) | 37 |
 | [LeagueOfLegends](https://github.com/SantiagoRR2004/LeagueOfLegends) | 36 |
@@ -133,7 +133,7 @@
 | [marcelpanse/tcg-pocket-collection-tracker](https://github.com/marcelpanse/tcg-pocket-collection-tracker) | 0 |
 | [nachogoro/nacional-adabyron-2026](https://github.com/nachogoro/nacional-adabyron-2026) | 0 |
 | [waveform80/pisense](https://github.com/waveform80/pisense) | 0 |
-| Total | 5433 |
+| Total | 5439 |
 
 ## Collaborators
 
