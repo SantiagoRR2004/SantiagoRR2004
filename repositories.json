@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 2,
     "userPullRequests": 2,
-    "commits": 2008,
-    "userCommits": 1208,
+    "commits": 2009,
+    "userCommits": 1209,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -366,7 +366,7 @@
       "14946102": "ronmonga",
       "145600579": "rorypfister",
       "98909961": "rubenfb23",
-      "100055739": "ry4242",
+      "100055739": "ryr4242",
       "150940164": "samuelalvarez034",
       "38170967": "sanshigo345",
       "51528076": "sbdh11",
@@ -959,6 +959,34 @@
       "65916846": "actions-user"
     }
   },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 20,
+    "userPullRequests": 20,
+    "commits": 292,
+    "userCommits": 49,
+    "languages": {
+      "CSV": 159211,
+      "JSON": 106912,
+      "Python": 11145,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
   "https://github.com/SantiagoRR2004/GRIA-Optativas": {
     "stars": 0,
     "forks": 0,
@@ -974,34 +1002,6 @@
     },
     "contributors": {
       "65916846": "actions-user"
-    }
-  },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 1,
-    "userIssues": 1,
-    "pullRequests": 19,
-    "userPullRequests": 19,
-    "commits": 290,
-    "userCommits": 48,
-    "languages": {
-      "CSV": 157626,
-      "JSON": 105032,
-      "Python": 11145,
-      "Pip Requirements": 26
-    },
-    "contributors": {
-      "3085862": "MrSchism",
-      "965090": "Nephyrin",
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "90837": "bgilmore",
-      "5363253": "casieber",
-      "55813982": "charleslvalve",
-      "41898282": "github-actions[bot]",
-      "24358216": "kisak-valve",
-      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/SIEX-CBR": {
@@ -1164,15 +1164,15 @@
   },
   "https://github.com/SantiagoRR2004/LeagueOfLegends": {
     "stars": 1,
-    "forks": 1,
-    "issues": 8,
-    "userIssues": 2,
-    "pullRequests": 3,
-    "userPullRequests": 3,
-    "commits": 54,
-    "userCommits": 36,
+    "forks": 2,
+    "issues": 9,
+    "userIssues": 8,
+    "pullRequests": 4,
+    "userPullRequests": 4,
+    "commits": 58,
+    "userCommits": 37,
     "languages": {
-      "CSV": 113946,
+      "CSV": 125108,
       "Python": 25128
     },
     "contributors": {
@@ -1245,6 +1245,23 @@
       "11855769": "danifg"
     }
   },
+  "https://github.com/SantiagoRR2004/GOTY": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 5,
+    "userIssues": 5,
+    "pullRequests": 7,
+    "userPullRequests": 7,
+    "commits": 38,
+    "userCommits": 31,
+    "languages": {
+      "Python": 7234,
+      "HTML": 7029
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
   "https://github.com/SantiagoRR2004/CIN-Deepfakes": {
     "stars": 0,
     "forks": 0,
@@ -1260,23 +1277,6 @@
     },
     "contributors": {
       "146563007": "AdanAgr"
-    }
-  },
-  "https://github.com/SantiagoRR2004/GOTY": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 5,
-    "userIssues": 5,
-    "pullRequests": 6,
-    "userPullRequests": 6,
-    "commits": 33,
-    "userCommits": 28,
-    "languages": {
-      "Python": 7102,
-      "HTML": 7016
-    },
-    "contributors": {
-      "65916846": "actions-user"
     }
   },
   "https://github.com/Sergiooo0/SIEX-CLIPS": {
@@ -1744,16 +1744,16 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6073,
-    "forks": 3639,
+    "stars": 6076,
+    "forks": 3641,
     "issues": 858,
     "userIssues": 2,
-    "pullRequests": 11512,
+    "pullRequests": 11514,
     "userPullRequests": 1,
-    "commits": 29230,
+    "commits": 29232,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37048626,
+      "TypeScript": 37048731,
       "JavaScript": 1746424,
       "Python": 1109,
       "HTML": 1063,
@@ -1796,6 +1796,7 @@
       "50538166": "CasualPokePlayer",
       "248778": "CatTrinket",
       "104919647": "Caznovia",
+      "77862536": "Celestia74",
       "22896712": "CheeseMuffin",
       "82059215": "Chessking345",
       "93556823": "ChloeNixon",
@@ -1869,7 +1870,6 @@
       "11675695": "Irraquated",
       "186186408": "JCLH-ETS",
       "943031": "Jakilutra",
-      "25420320": "JavaIsTheWorst",
       "2058763": "Jay2645",
       "105767997": "Jimmy-Hendrix",
       "3244216": "Joimer",
@@ -2063,7 +2063,7 @@
       "2404098": "rissole",
       "14946102": "ronmonga",
       "145600579": "rorypfister",
-      "100055739": "ry4242",
+      "100055739": "ryr4242",
       "51528076": "sbdh11",
       "117249": "scheibo",
       "9142425": "scoopapa",
@@ -2142,7 +2142,7 @@
     }
   },
   "https://github.com/marcelpanse/tcg-pocket-collection-tracker": {
-    "stars": 161,
+    "stars": 160,
     "forks": 50,
     "issues": 290,
     "userIssues": 1,
