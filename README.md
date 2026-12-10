@@ -57,7 +57,7 @@
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1210 |
+| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1211 |
 | [Pokemon-Thesis](https://github.com/SantiagoRR2004/Pokemon-Thesis) | 448 |
 | [Pokemon](https://github.com/SantiagoRR2004/Pokemon) | 359 |
 | [LucachuTW/IS-Grupo301](https://github.com/LucachuTW/IS-Grupo301) | 182 |
@@ -85,8 +85,8 @@
 | [Hackathon-EY](https://github.com/SantiagoRR2004/Hackathon-EY) | 64 |
 | [RI](https://github.com/SantiagoRR2004/RI) | 64 |
 | [SIRE-Ada](https://github.com/SantiagoRR2004/SIRE-Ada) | 60 |
+| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 51 |
 | [pythocron](https://github.com/SantiagoRR2004/pythocron) | 50 |
-| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 49 |
 | [GRIA-Optativas](https://github.com/SantiagoRR2004/GRIA-Optativas) | 48 |
 | [SIEX-CBR](https://github.com/SantiagoRR2004/SIEX-CBR) | 47 |
 | [SIRE-Lustre](https://github.com/SantiagoRR2004/SIRE-Lustre) | 45 |
@@ -100,7 +100,7 @@
 | [SantiagoRR2004.github.io](https://github.com/SantiagoRR2004/SantiagoRR2004.github.io) | 36 |
 | [Hackathon](https://github.com/SantiagoRR2004/Hackathon) | 34 |
 | [ABIA-Connect4](https://github.com/SantiagoRR2004/ABIA-Connect4) | 33 |
-| [GOTY](https://github.com/SantiagoRR2004/GOTY) | 31 |
+| [AwardPredictions](https://github.com/SantiagoRR2004/AwardPredictions) | 31 |
 | [CIN-Deepfakes](https://github.com/SantiagoRR2004/CIN-Deepfakes) | 30 |
 | [Sergiooo0/SIEX-CLIPS](https://github.com/Sergiooo0/SIEX-CLIPS) | 28 |
 | [LucachuTW/CARDS-PokemonPocket-scrapper](https://github.com/LucachuTW/CARDS-PokemonPocket-scrapper) | 26 |
@@ -133,7 +133,7 @@
 | [marcelpanse/tcg-pocket-collection-tracker](https://github.com/marcelpanse/tcg-pocket-collection-tracker) | 0 |
 | [nachogoro/nacional-adabyron-2026](https://github.com/nachogoro/nacional-adabyron-2026) | 0 |
 | [waveform80/pisense](https://github.com/waveform80/pisense) | 0 |
-| Total | 5446 |
+| Total | 5449 |
 
 ## Collaborators
 
