@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 2,
     "userPullRequests": 2,
-    "commits": 2012,
-    "userCommits": 1212,
+    "commits": 2013,
+    "userCommits": 1213,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -947,13 +947,13 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 22,
-    "userPullRequests": 22,
-    "commits": 296,
-    "userCommits": 52,
+    "pullRequests": 24,
+    "userPullRequests": 24,
+    "commits": 298,
+    "userCommits": 53,
     "languages": {
-      "CSV": 160004,
-      "JSON": 107416,
+      "CSV": 160792,
+      "JSON": 107921,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -1209,6 +1209,23 @@
     },
     "contributors": {}
   },
+  "https://github.com/SantiagoRR2004/AwardPredictions": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 6,
+    "userIssues": 6,
+    "pullRequests": 8,
+    "userPullRequests": 8,
+    "commits": 41,
+    "userCommits": 34,
+    "languages": {
+      "Python": 7234,
+      "HTML": 7029
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
   "https://github.com/SantiagoRR2004/Hackathon": {
     "stars": 0,
     "forks": 0,
@@ -1243,23 +1260,6 @@
     "contributors": {
       "76734632": "Sergiooo0",
       "11855769": "danifg"
-    }
-  },
-  "https://github.com/SantiagoRR2004/AwardPredictions": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 5,
-    "userIssues": 5,
-    "pullRequests": 7,
-    "userPullRequests": 7,
-    "commits": 38,
-    "userCommits": 31,
-    "languages": {
-      "Python": 7234,
-      "HTML": 7029
-    },
-    "contributors": {
-      "65916846": "actions-user"
     }
   },
   "https://github.com/SantiagoRR2004/CIN-Deepfakes": {
@@ -1745,15 +1745,15 @@
   },
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6079,
-    "forks": 3641,
-    "issues": 858,
+    "forks": 3642,
+    "issues": 859,
     "userIssues": 2,
-    "pullRequests": 11520,
+    "pullRequests": 11524,
     "userPullRequests": 1,
-    "commits": 29237,
+    "commits": 29239,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37094326,
+      "TypeScript": 37094765,
       "JavaScript": 1746424,
       "Python": 1109,
       "HTML": 1063,
@@ -2106,14 +2106,14 @@
   "https://github.com/PocketDecks/pokemon-tcg-pocket-cards": {
     "stars": 144,
     "forks": 16,
-    "issues": 10,
+    "issues": 11,
     "userIssues": 1,
-    "pullRequests": 87,
+    "pullRequests": 89,
     "userPullRequests": 0,
-    "commits": 338,
+    "commits": 340,
     "userCommits": 0,
     "languages": {
-      "Python": 369299
+      "Python": 466619
     },
     "contributors": {
       "48692915": "Polyphian",
@@ -2142,7 +2142,7 @@
     }
   },
   "https://github.com/marcelpanse/tcg-pocket-collection-tracker": {
-    "stars": 160,
+    "stars": 159,
     "forks": 50,
     "issues": 290,
     "userIssues": 1,

@@ -16,13 +16,13 @@
 
 | <img width="1000"><br><p align="center">Language | <img width="1000" height="1"><br><p align="center">Bytes | <img width="1000" height="1"><br><p align="center">Percentage |
 |:----------|:----------:|----------:|
-| [TypeScript](https://github.com/search?q=user:SantiagoRR2004+language:TypeScript) | 35.9 MB | 61.93% |
-| [HTML](https://github.com/search?q=user:SantiagoRR2004+language:HTML) | 7.8 MB | 13.48% |
-| [Python](https://github.com/search?q=user:SantiagoRR2004+language:Python) | 6.7 MB | 11.57% |
+| [TypeScript](https://github.com/search?q=user:SantiagoRR2004+language:TypeScript) | 35.9 MB | 61.83% |
+| [HTML](https://github.com/search?q=user:SantiagoRR2004+language:HTML) | 7.8 MB | 13.45% |
+| [Python](https://github.com/search?q=user:SantiagoRR2004+language:Python) | 6.8 MB | 11.71% |
 | [PlantUML](https://github.com/search?q=user:SantiagoRR2004+language:PlantUML) | 2.8 MB | 4.89% |
-| [JavaScript](https://github.com/search?q=user:SantiagoRR2004+language:JavaScript) | 1.8 MB | 3.13% |
-| [JSON](https://github.com/search?q=user:SantiagoRR2004+language:JSON) | 815.4 kB | 1.37% |
-| [CSV](https://github.com/search?q=user:SantiagoRR2004+language:CSV) | 552.5 kB | 0.93% |
+| [JavaScript](https://github.com/search?q=user:SantiagoRR2004+language:JavaScript) | 1.8 MB | 3.12% |
+| [JSON](https://github.com/search?q=user:SantiagoRR2004+language:JSON) | 815.9 kB | 1.37% |
+| [CSV](https://github.com/search?q=user:SantiagoRR2004+language:CSV) | 553.3 kB | 0.93% |
 | [Java](https://github.com/search?q=user:SantiagoRR2004+language:Java) | 444.7 kB | 0.75% |
 | [Jupyter Notebook](https://github.com/search?q=user:SantiagoRR2004+language:"Jupyter+Notebook") | 440.3 kB | 0.74% |
 | [ASL](https://github.com/search?q=user:SantiagoRR2004+language:ASL) | 119.8 kB | 0.20% |
@@ -51,13 +51,13 @@
 | [Procfile](https://github.com/search?q=user:SantiagoRR2004+language:Procfile) | 32.0 B | 0.00% |
 | [robots.txt](https://github.com/search?q=user:SantiagoRR2004+language:robots.txt) | 25.0 B | 0.00% |
 | [Ignore List](https://github.com/search?q=user:SantiagoRR2004+language:"Ignore+List") | 15.0 B | 0.00% |
-| Total | 58.0 MB | 100.00% |
+| Total | 58.1 MB | 100.00% |
 
 ## Repositories
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1212 |
+| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1213 |
 | [Pokemon-Thesis](https://github.com/SantiagoRR2004/Pokemon-Thesis) | 448 |
 | [Pokemon](https://github.com/SantiagoRR2004/Pokemon) | 359 |
 | [LucachuTW/IS-Grupo301](https://github.com/LucachuTW/IS-Grupo301) | 182 |
@@ -85,7 +85,7 @@
 | [Hackathon-EY](https://github.com/SantiagoRR2004/Hackathon-EY) | 64 |
 | [RI](https://github.com/SantiagoRR2004/RI) | 64 |
 | [SIRE-Ada](https://github.com/SantiagoRR2004/SIRE-Ada) | 60 |
-| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 52 |
+| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 53 |
 | [pythocron](https://github.com/SantiagoRR2004/pythocron) | 50 |
 | [GRIA-Optativas](https://github.com/SantiagoRR2004/GRIA-Optativas) | 48 |
 | [SIEX-CBR](https://github.com/SantiagoRR2004/SIEX-CBR) | 47 |
@@ -98,9 +98,9 @@
 | [APAU_II-FineTuning](https://github.com/SantiagoRR2004/APAU_II-FineTuning) | 37 |
 | [LeagueOfLegends](https://github.com/SantiagoRR2004/LeagueOfLegends) | 37 |
 | [SantiagoRR2004.github.io](https://github.com/SantiagoRR2004/SantiagoRR2004.github.io) | 36 |
+| [AwardPredictions](https://github.com/SantiagoRR2004/AwardPredictions) | 34 |
 | [Hackathon](https://github.com/SantiagoRR2004/Hackathon) | 34 |
 | [ABIA-Connect4](https://github.com/SantiagoRR2004/ABIA-Connect4) | 33 |
-| [AwardPredictions](https://github.com/SantiagoRR2004/AwardPredictions) | 31 |
 | [CIN-Deepfakes](https://github.com/SantiagoRR2004/CIN-Deepfakes) | 30 |
 | [Sergiooo0/SIEX-CLIPS](https://github.com/Sergiooo0/SIEX-CLIPS) | 28 |
 | [LucachuTW/CARDS-PokemonPocket-scrapper](https://github.com/LucachuTW/CARDS-PokemonPocket-scrapper) | 26 |
@@ -133,7 +133,7 @@
 | [marcelpanse/tcg-pocket-collection-tracker](https://github.com/marcelpanse/tcg-pocket-collection-tracker) | 0 |
 | [nachogoro/nacional-adabyron-2026](https://github.com/nachogoro/nacional-adabyron-2026) | 0 |
 | [waveform80/pisense](https://github.com/waveform80/pisense) | 0 |
-| Total | 5451 |
+| Total | 5456 |
 
 ## Collaborators
 
