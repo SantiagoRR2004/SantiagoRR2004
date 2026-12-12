@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 2,
     "userPullRequests": 2,
-    "commits": 2013,
-    "userCommits": 1213,
+    "commits": 2014,
+    "userCommits": 1214,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -947,13 +947,13 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 24,
-    "userPullRequests": 24,
-    "commits": 298,
-    "userCommits": 53,
+    "pullRequests": 25,
+    "userPullRequests": 25,
+    "commits": 302,
+    "userCommits": 55,
     "languages": {
-      "CSV": 160792,
-      "JSON": 107921,
+      "CSV": 161577,
+      "JSON": 108276,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -1163,7 +1163,7 @@
     }
   },
   "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 1,
+    "stars": 2,
     "forks": 2,
     "issues": 9,
     "userIssues": 8,
@@ -1620,10 +1620,10 @@
   },
   "https://github.com/SantiagoRR2004/Route-66": {
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "issues": 0,
     "userIssues": 0,
-    "pullRequests": 5,
+    "pullRequests": 6,
     "userPullRequests": 5,
     "commits": 8,
     "userCommits": 6,
@@ -1744,11 +1744,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6079,
-    "forks": 3642,
+    "stars": 6083,
+    "forks": 3643,
     "issues": 859,
     "userIssues": 2,
-    "pullRequests": 11524,
+    "pullRequests": 11526,
     "userPullRequests": 1,
     "commits": 29239,
     "userCommits": 1,
@@ -2108,12 +2108,12 @@
     "forks": 16,
     "issues": 11,
     "userIssues": 1,
-    "pullRequests": 89,
+    "pullRequests": 90,
     "userPullRequests": 0,
-    "commits": 340,
+    "commits": 341,
     "userCommits": 0,
     "languages": {
-      "Python": 466619
+      "Python": 496729
     },
     "contributors": {
       "48692915": "Polyphian",
