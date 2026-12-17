@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 2,
     "userPullRequests": 2,
-    "commits": 2019,
-    "userCommits": 1219,
+    "commits": 2020,
+    "userCommits": 1220,
     "languages": {
       "Python": 23541,
       "Shell": 2075
@@ -934,8 +934,8 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 31,
-    "userPullRequests": 31,
+    "pullRequests": 32,
+    "userPullRequests": 32,
     "commits": 314,
     "userCommits": 61,
     "languages": {
@@ -1174,10 +1174,10 @@
     "userIssues": 8,
     "pullRequests": 4,
     "userPullRequests": 4,
-    "commits": 60,
+    "commits": 62,
     "userCommits": 37,
     "languages": {
-      "CSV": 125258,
+      "CSV": 126250,
       "Python": 25128
     },
     "contributors": {
@@ -1750,15 +1750,15 @@
   },
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6094,
-    "forks": 3650,
+    "forks": 3651,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11530,
+    "pullRequests": 11532,
     "userPullRequests": 1,
-    "commits": 29250,
+    "commits": 29251,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37098590,
+      "TypeScript": 37098383,
       "JavaScript": 1748414,
       "Python": 1109,
       "HTML": 1063,
