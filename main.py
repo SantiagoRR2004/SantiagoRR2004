@@ -186,6 +186,10 @@ if __name__ == "__main__":
 
     previousCollaborators.update(collaborators)
 
+    # Reset the count of old collaborators
+    for collabId in set(previousCollaborators.keys()) - set(collaborators.keys()):
+        previousCollaborators[collabId]["count"] = 0
+
     # Sort by count descending and then by username
     previousCollaborators = dict(
         sorted(
