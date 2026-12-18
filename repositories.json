@@ -4,12 +4,12 @@
     "forks": 2,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 2,
-    "userPullRequests": 2,
-    "commits": 2020,
-    "userCommits": 1220,
+    "pullRequests": 3,
+    "userPullRequests": 3,
+    "commits": 2024,
+    "userCommits": 1224,
     "languages": {
-      "Python": 23541,
+      "Python": 23721,
       "Shell": 2075
     },
     "contributors": {
@@ -934,13 +934,13 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 32,
-    "userPullRequests": 32,
-    "commits": 314,
-    "userCommits": 61,
+    "pullRequests": 33,
+    "userPullRequests": 33,
+    "commits": 316,
+    "userCommits": 62,
     "languages": {
-      "CSV": 164718,
-      "JSON": 108910,
+      "CSV": 165504,
+      "JSON": 109234,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -1146,6 +1146,37 @@
       "65916846": "actions-user"
     }
   },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 9,
+    "userIssues": 8,
+    "pullRequests": 4,
+    "userPullRequests": 4,
+    "commits": 64,
+    "userCommits": 38,
+    "languages": {
+      "CSV": 126294,
+      "Python": 25128
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
   "https://github.com/SantiagoRR2004/APAU_II-FineTuning": {
     "stars": 0,
     "forks": 0,
@@ -1165,37 +1196,6 @@
       "116092074": "daor95",
       "2480261": "sdocio",
       "116091929": "usbt0p"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 9,
-    "userIssues": 8,
-    "pullRequests": 4,
-    "userPullRequests": 4,
-    "commits": 62,
-    "userCommits": 37,
-    "languages": {
-      "CSV": 126250,
-      "Python": 25128
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/SantiagoRR2004.github.io": {
@@ -1750,10 +1750,10 @@
   },
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6094,
-    "forks": 3651,
+    "forks": 3652,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11532,
+    "pullRequests": 11534,
     "userPullRequests": 1,
     "commits": 29251,
     "userCommits": 1,
@@ -2151,14 +2151,14 @@
     "forks": 51,
     "issues": 290,
     "userIssues": 1,
-    "pullRequests": 753,
+    "pullRequests": 754,
     "userPullRequests": 0,
-    "commits": 864,
+    "commits": 875,
     "userCommits": 0,
     "languages": {
-      "TypeScript": 541706,
-      "JavaScript": 13169,
+      "TypeScript": 527324,
       "PLpgSQL": 11992,
+      "JavaScript": 11399,
       "HTML": 3136,
       "CSS": 1965
     },
