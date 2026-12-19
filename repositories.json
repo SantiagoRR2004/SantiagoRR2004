@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2024,
-    "userCommits": 1224,
+    "commits": 2025,
+    "userCommits": 1225,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -934,13 +934,13 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 33,
-    "userPullRequests": 33,
-    "commits": 316,
-    "userCommits": 62,
+    "pullRequests": 34,
+    "userPullRequests": 34,
+    "commits": 318,
+    "userCommits": 63,
     "languages": {
-      "CSV": 165504,
-      "JSON": 109234,
+      "CSV": 166291,
+      "JSON": 109388,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -953,6 +953,7 @@
       "90837": "bgilmore",
       "5363253": "casieber",
       "55813982": "charleslvalve",
+      "582974": "danieljennings",
       "41898282": "github-actions[bot]",
       "24358216": "kisak-valve",
       "49570952": "mikela-valve"
@@ -1669,7 +1670,7 @@
     }
   },
   "https://github.com/hsahovic/poke-env": {
-    "stars": 547,
+    "stars": 548,
     "forks": 147,
     "issues": 291,
     "userIssues": 5,
@@ -1749,11 +1750,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6094,
-    "forks": 3652,
+    "stars": 6096,
+    "forks": 3651,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11534,
+    "pullRequests": 11535,
     "userPullRequests": 1,
     "commits": 29251,
     "userCommits": 1,
@@ -2113,12 +2114,12 @@
     "forks": 16,
     "issues": 11,
     "userIssues": 1,
-    "pullRequests": 90,
+    "pullRequests": 95,
     "userPullRequests": 0,
-    "commits": 341,
+    "commits": 346,
     "userCommits": 0,
     "languages": {
-      "Python": 496729
+      "Python": 467476
     },
     "contributors": {
       "48692915": "Polyphian",
@@ -2151,7 +2152,7 @@
     "forks": 51,
     "issues": 290,
     "userIssues": 1,
-    "pullRequests": 754,
+    "pullRequests": 755,
     "userPullRequests": 0,
     "commits": 875,
     "userCommits": 0,
