@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2027,
-    "userCommits": 1227,
+    "commits": 2028,
+    "userCommits": 1228,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -851,6 +851,36 @@
       "114695520": "santipvz"
     }
   },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 37,
+    "userPullRequests": 37,
+    "commits": 325,
+    "userCommits": 67,
+    "languages": {
+      "CSV": 168652,
+      "JSON": 109388,
+      "Python": 11145,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "529930": "Plagman",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "582974": "danieljennings",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
   "https://github.com/SantiagoRR2004/VIAR": {
     "stars": 0,
     "forks": 1,
@@ -927,36 +957,6 @@
       "76734632": "Sergiooo0",
       "65916846": "actions-user",
       "66303056": "mfgavilanes"
-    }
-  },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 2,
-    "userIssues": 2,
-    "pullRequests": 36,
-    "userPullRequests": 36,
-    "commits": 320,
-    "userCommits": 64,
-    "languages": {
-      "CSV": 167078,
-      "JSON": 109388,
-      "Python": 11145,
-      "Pip Requirements": 26
-    },
-    "contributors": {
-      "3085862": "MrSchism",
-      "965090": "Nephyrin",
-      "529930": "Plagman",
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "90837": "bgilmore",
-      "5363253": "casieber",
-      "55813982": "charleslvalve",
-      "582974": "danieljennings",
-      "41898282": "github-actions[bot]",
-      "24358216": "kisak-valve",
-      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/SIRE-Ada": {
@@ -1674,7 +1674,7 @@
     "forks": 147,
     "issues": 291,
     "userIssues": 5,
-    "pullRequests": 682,
+    "pullRequests": 683,
     "userPullRequests": 5,
     "commits": 1423,
     "userCommits": 3,
@@ -1750,16 +1750,16 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6102,
-    "forks": 3650,
+    "stars": 6103,
+    "forks": 3649,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11537,
+    "pullRequests": 11542,
     "userPullRequests": 1,
-    "commits": 29255,
+    "commits": 29262,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37098580,
+      "TypeScript": 37102835,
       "JavaScript": 1749267,
       "Python": 1109,
       "HTML": 1063,
