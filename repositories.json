@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2029,
-    "userCommits": 1229,
+    "commits": 2030,
+    "userCommits": 1230,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -311,7 +311,6 @@
       "12997034": "jcgmoreno64",
       "31784624": "jcheng412",
       "73377131": "jejnaj",
-      "166717111": "jerryjhird",
       "140982580": "jkim2729",
       "20179510": "jmclemo6",
       "88639923": "kabilapok",
@@ -830,6 +829,36 @@
       "57989328": "d-candal"
     }
   },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 39,
+    "userPullRequests": 39,
+    "commits": 329,
+    "userCommits": 69,
+    "languages": {
+      "CSV": 170225,
+      "JSON": 109388,
+      "Python": 11145,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "529930": "Plagman",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "582974": "danieljennings",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
   "https://github.com/santipvz/IC-Threads": {
     "stars": 0,
     "forks": 0,
@@ -849,36 +878,6 @@
       "111541607": "lborrajo",
       "70293484": "macarracedo",
       "114695520": "santipvz"
-    }
-  },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 2,
-    "userIssues": 2,
-    "pullRequests": 38,
-    "userPullRequests": 38,
-    "commits": 327,
-    "userCommits": 68,
-    "languages": {
-      "CSV": 169439,
-      "JSON": 109388,
-      "Python": 11145,
-      "Pip Requirements": 26
-    },
-    "contributors": {
-      "3085862": "MrSchism",
-      "965090": "Nephyrin",
-      "529930": "Plagman",
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "90837": "bgilmore",
-      "5363253": "casieber",
-      "55813982": "charleslvalve",
-      "582974": "danieljennings",
-      "41898282": "github-actions[bot]",
-      "24358216": "kisak-valve",
-      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/VIAR": {
@@ -1008,6 +1007,37 @@
     },
     "contributors": {
       "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 12,
+    "userIssues": 11,
+    "pullRequests": 7,
+    "userPullRequests": 7,
+    "commits": 75,
+    "userCommits": 47,
+    "languages": {
+      "CSV": 127264,
+      "Python": 28119
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/SIEX-CBR": {
@@ -1145,37 +1175,6 @@
     },
     "contributors": {
       "65916846": "actions-user"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 9,
-    "userIssues": 8,
-    "pullRequests": 4,
-    "userPullRequests": 4,
-    "commits": 64,
-    "userCommits": 38,
-    "languages": {
-      "CSV": 126294,
-      "Python": 25128
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/APAU_II-FineTuning": {
@@ -1671,7 +1670,7 @@
     }
   },
   "https://github.com/hsahovic/poke-env": {
-    "stars": 548,
+    "stars": 549,
     "forks": 147,
     "issues": 291,
     "userIssues": 5,
@@ -1751,16 +1750,16 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6104,
-    "forks": 3650,
+    "stars": 6105,
+    "forks": 3651,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11546,
+    "pullRequests": 11549,
     "userPullRequests": 1,
-    "commits": 29272,
+    "commits": 29276,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37103520,
+      "TypeScript": 37103215,
       "JavaScript": 1751103,
       "Python": 1109,
       "HTML": 1063,
@@ -2155,10 +2154,10 @@
     "userIssues": 1,
     "pullRequests": 757,
     "userPullRequests": 0,
-    "commits": 878,
+    "commits": 879,
     "userCommits": 0,
     "languages": {
-      "TypeScript": 528204,
+      "TypeScript": 528502,
       "PLpgSQL": 11992,
       "JavaScript": 11399,
       "HTML": 3136,
