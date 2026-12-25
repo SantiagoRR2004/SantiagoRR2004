@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2030,
-    "userCommits": 1230,
+    "commits": 2031,
+    "userCommits": 1231,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -834,13 +834,13 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 39,
-    "userPullRequests": 39,
-    "commits": 329,
-    "userCommits": 69,
+    "pullRequests": 40,
+    "userPullRequests": 40,
+    "commits": 331,
+    "userCommits": 70,
     "languages": {
-      "CSV": 170225,
-      "JSON": 109388,
+      "CSV": 171014,
+      "JSON": 109616,
       "Python": 11145,
       "Pip Requirements": 26
     },
@@ -1671,7 +1671,7 @@
   },
   "https://github.com/hsahovic/poke-env": {
     "stars": 549,
-    "forks": 147,
+    "forks": 146,
     "issues": 291,
     "userIssues": 5,
     "pullRequests": 683,
@@ -1750,16 +1750,16 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6105,
-    "forks": 3651,
+    "stars": 6107,
+    "forks": 3652,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11549,
+    "pullRequests": 11556,
     "userPullRequests": 1,
-    "commits": 29276,
+    "commits": 29277,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37103215,
+      "TypeScript": 37103258,
       "JavaScript": 1751103,
       "Python": 1109,
       "HTML": 1063,
