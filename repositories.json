@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2031,
-    "userCommits": 1231,
+    "commits": 2032,
+    "userCommits": 1232,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -810,36 +810,17 @@
       "65916846": "actions-user"
     }
   },
-  "https://github.com/SantiagoRR2004/MITEX": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 0,
-    "userPullRequests": 0,
-    "commits": 109,
-    "userCommits": 70,
-    "languages": {
-      "Python": 150164,
-      "Shell": 762
-    },
-    "contributors": {
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "57989328": "d-candal"
-    }
-  },
   "https://github.com/SantiagoRR2004/Steam-TopSellers": {
     "stars": 0,
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 40,
-    "userPullRequests": 40,
-    "commits": 331,
-    "userCommits": 70,
+    "pullRequests": 41,
+    "userPullRequests": 41,
+    "commits": 333,
+    "userCommits": 71,
     "languages": {
-      "CSV": 171014,
+      "CSV": 171806,
       "JSON": 109616,
       "Python": 11145,
       "Pip Requirements": 26
@@ -857,6 +838,25 @@
       "41898282": "github-actions[bot]",
       "24358216": "kisak-valve",
       "49570952": "mikela-valve"
+    }
+  },
+  "https://github.com/SantiagoRR2004/MITEX": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 109,
+    "userCommits": 70,
+    "languages": {
+      "Python": 150164,
+      "Shell": 762
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "57989328": "d-candal"
     }
   },
   "https://github.com/santipvz/IC-Threads": {
@@ -975,6 +975,37 @@
       "66303056": "mfgavilanes"
     }
   },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 16,
+    "userIssues": 15,
+    "pullRequests": 9,
+    "userPullRequests": 9,
+    "commits": 83,
+    "userCommits": 54,
+    "languages": {
+      "CSV": 127264,
+      "Python": 33400
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
   "https://github.com/SantiagoRR2004/pythocron": {
     "stars": 0,
     "forks": 0,
@@ -1007,37 +1038,6 @@
     },
     "contributors": {
       "65916846": "actions-user"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 12,
-    "userIssues": 11,
-    "pullRequests": 7,
-    "userPullRequests": 7,
-    "commits": 75,
-    "userCommits": 47,
-    "languages": {
-      "CSV": 127264,
-      "Python": 28119
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/SIEX-CBR": {
@@ -1750,11 +1750,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6107,
-    "forks": 3652,
+    "stars": 6110,
+    "forks": 3653,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11556,
+    "pullRequests": 11561,
     "userPullRequests": 1,
     "commits": 29277,
     "userCommits": 1,
