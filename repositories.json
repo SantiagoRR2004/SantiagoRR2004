@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2032,
-    "userCommits": 1232,
+    "commits": 2033,
+    "userCommits": 1233,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -791,36 +791,17 @@
       "66303056": "mfgavilanes"
     }
   },
-  "https://github.com/SantiagoRR2004/English-IrregularVerbs": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 0,
-    "userPullRequests": 0,
-    "commits": 90,
-    "userCommits": 71,
-    "languages": {
-      "Python": 18765,
-      "JavaScript": 14151,
-      "CSS": 2896,
-      "HTML": 2861
-    },
-    "contributors": {
-      "65916846": "actions-user"
-    }
-  },
   "https://github.com/SantiagoRR2004/Steam-TopSellers": {
     "stars": 0,
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 41,
-    "userPullRequests": 41,
-    "commits": 333,
-    "userCommits": 71,
+    "pullRequests": 42,
+    "userPullRequests": 42,
+    "commits": 335,
+    "userCommits": 72,
     "languages": {
-      "CSV": 171806,
+      "CSV": 172598,
       "JSON": 109616,
       "Python": 11145,
       "Pip Requirements": 26
@@ -840,6 +821,25 @@
       "49570952": "mikela-valve"
     }
   },
+  "https://github.com/SantiagoRR2004/English-IrregularVerbs": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 90,
+    "userCommits": 71,
+    "languages": {
+      "Python": 18765,
+      "JavaScript": 14151,
+      "CSS": 2896,
+      "HTML": 2861
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
   "https://github.com/SantiagoRR2004/MITEX": {
     "stars": 0,
     "forks": 0,
@@ -857,6 +857,37 @@
       "76734632": "Sergiooo0",
       "65916846": "actions-user",
       "57989328": "d-candal"
+    }
+  },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 19,
+    "userIssues": 18,
+    "pullRequests": 13,
+    "userPullRequests": 13,
+    "commits": 100,
+    "userCommits": 69,
+    "languages": {
+      "CSV": 257506,
+      "Python": 37697
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
     }
   },
   "https://github.com/santipvz/IC-Threads": {
@@ -973,37 +1004,6 @@
     "contributors": {
       "76734632": "Sergiooo0",
       "66303056": "mfgavilanes"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 16,
-    "userIssues": 15,
-    "pullRequests": 9,
-    "userPullRequests": 9,
-    "commits": 83,
-    "userCommits": 54,
-    "languages": {
-      "CSV": 127264,
-      "Python": 33400
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/pythocron": {
@@ -1750,17 +1750,17 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6110,
+    "stars": 6111,
     "forks": 3653,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11561,
+    "pullRequests": 11563,
     "userPullRequests": 1,
-    "commits": 29277,
+    "commits": 29279,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37103258,
-      "JavaScript": 1751103,
+      "TypeScript": 37105672,
+      "JavaScript": 1753122,
       "Python": 1109,
       "HTML": 1063,
       "CSS": 351,
