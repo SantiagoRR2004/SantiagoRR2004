@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2033,
-    "userCommits": 1233,
+    "commits": 2034,
+    "userCommits": 1234,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -697,6 +697,37 @@
       "114695520": "santipvz"
     }
   },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 26,
+    "userIssues": 25,
+    "pullRequests": 19,
+    "userPullRequests": 19,
+    "commits": 120,
+    "userCommits": 89,
+    "languages": {
+      "CSV": 924334,
+      "Python": 40800
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
   "https://github.com/SantiagoRR2004/ABIA-RubiksCube": {
     "stars": 0,
     "forks": 0,
@@ -796,12 +827,12 @@
     "forks": 0,
     "issues": 2,
     "userIssues": 2,
-    "pullRequests": 42,
-    "userPullRequests": 42,
-    "commits": 335,
-    "userCommits": 72,
+    "pullRequests": 43,
+    "userPullRequests": 43,
+    "commits": 337,
+    "userCommits": 73,
     "languages": {
-      "CSV": 172598,
+      "CSV": 173387,
       "JSON": 109616,
       "Python": 11145,
       "Pip Requirements": 26
@@ -857,37 +888,6 @@
       "76734632": "Sergiooo0",
       "65916846": "actions-user",
       "57989328": "d-candal"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 19,
-    "userIssues": 18,
-    "pullRequests": 13,
-    "userPullRequests": 13,
-    "commits": 100,
-    "userCommits": 69,
-    "languages": {
-      "CSV": 257506,
-      "Python": 37697
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/santipvz/IC-Threads": {
@@ -1751,15 +1751,15 @@
   },
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6111,
-    "forks": 3653,
+    "forks": 3654,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11563,
+    "pullRequests": 11572,
     "userPullRequests": 1,
-    "commits": 29279,
+    "commits": 29280,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37105672,
+      "TypeScript": 37105698,
       "JavaScript": 1753122,
       "Python": 1109,
       "HTML": 1063,
@@ -2114,9 +2114,9 @@
     "forks": 16,
     "issues": 11,
     "userIssues": 1,
-    "pullRequests": 95,
+    "pullRequests": 96,
     "userPullRequests": 0,
-    "commits": 346,
+    "commits": 347,
     "userCommits": 0,
     "languages": {
       "Python": 467476
