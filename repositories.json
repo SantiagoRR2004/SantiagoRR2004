@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2034,
-    "userCommits": 1234,
+    "commits": 2035,
+    "userCommits": 1235,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -645,6 +645,38 @@
       "65916846": "actions-user"
     }
   },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 3,
+    "issues": 27,
+    "userIssues": 26,
+    "pullRequests": 21,
+    "userPullRequests": 21,
+    "commits": 127,
+    "userCommits": 93,
+    "languages": {
+      "CSV": 795332,
+      "Python": 40800
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "150667448": "Barandelaa",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
   "https://github.com/SantiagoRR2004/Modules": {
     "stars": 0,
     "forks": 0,
@@ -695,37 +727,6 @@
       "114821260": "MiguelSanromanRivero",
       "65916846": "actions-user",
       "114695520": "santipvz"
-    }
-  },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 2,
-    "issues": 26,
-    "userIssues": 25,
-    "pullRequests": 19,
-    "userPullRequests": 19,
-    "commits": 120,
-    "userCommits": 89,
-    "languages": {
-      "CSV": 924334,
-      "Python": 40800
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/ABIA-RubiksCube": {
@@ -801,6 +802,36 @@
       "19648816": "yeraidm"
     }
   },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 44,
+    "userPullRequests": 44,
+    "commits": 339,
+    "userCommits": 74,
+    "languages": {
+      "CSV": 174175,
+      "JSON": 109616,
+      "Python": 11145,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "529930": "Plagman",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "582974": "danieljennings",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
   "https://github.com/SantiagoRR2004/WSEM": {
     "stars": 0,
     "forks": 0,
@@ -820,36 +851,6 @@
       "76734632": "Sergiooo0",
       "65916846": "actions-user",
       "66303056": "mfgavilanes"
-    }
-  },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 2,
-    "userIssues": 2,
-    "pullRequests": 43,
-    "userPullRequests": 43,
-    "commits": 337,
-    "userCommits": 73,
-    "languages": {
-      "CSV": 173387,
-      "JSON": 109616,
-      "Python": 11145,
-      "Pip Requirements": 26
-    },
-    "contributors": {
-      "3085862": "MrSchism",
-      "965090": "Nephyrin",
-      "529930": "Plagman",
-      "76734632": "Sergiooo0",
-      "65916846": "actions-user",
-      "90837": "bgilmore",
-      "5363253": "casieber",
-      "55813982": "charleslvalve",
-      "582974": "danieljennings",
-      "41898282": "github-actions[bot]",
-      "24358216": "kisak-valve",
-      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/English-IrregularVerbs": {
@@ -1750,11 +1751,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6111,
-    "forks": 3654,
+    "stars": 6114,
+    "forks": 3657,
     "issues": 861,
     "userIssues": 2,
-    "pullRequests": 11572,
+    "pullRequests": 11573,
     "userPullRequests": 1,
     "commits": 29280,
     "userCommits": 1,
@@ -2148,7 +2149,7 @@
     }
   },
   "https://github.com/marcelpanse/tcg-pocket-collection-tracker": {
-    "stars": 159,
+    "stars": 160,
     "forks": 51,
     "issues": 290,
     "userIssues": 1,
