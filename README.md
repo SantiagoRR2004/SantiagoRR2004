@@ -58,7 +58,7 @@
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1235 |
+| [SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1236 |
 | [Pokemon-Thesis](https://github.com/SantiagoRR2004/Pokemon-Thesis) | 448 |
 | [Pokemon](https://github.com/SantiagoRR2004/Pokemon) | 359 |
 | [LucachuTW/IS-Grupo301](https://github.com/LucachuTW/IS-Grupo301) | 182 |
@@ -77,8 +77,8 @@
 | [ABIA-RubiksCube](https://github.com/SantiagoRR2004/ABIA-RubiksCube) | 85 |
 | [LinkedinScraper](https://github.com/SantiagoRR2004/LinkedinScraper) | 82 |
 | [PIC-Python](https://github.com/SantiagoRR2004/PIC-Python) | 82 |
+| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 75 |
 | [PLN](https://github.com/SantiagoRR2004/PLN) | 74 |
-| [Steam-TopSellers](https://github.com/SantiagoRR2004/Steam-TopSellers) | 74 |
 | [WSEM](https://github.com/SantiagoRR2004/WSEM) | 74 |
 | [English-IrregularVerbs](https://github.com/SantiagoRR2004/English-IrregularVerbs) | 71 |
 | [MITEX](https://github.com/SantiagoRR2004/MITEX) | 70 |
@@ -134,7 +134,7 @@
 | [marcelpanse/tcg-pocket-collection-tracker](https://github.com/marcelpanse/tcg-pocket-collection-tracker) | 0 |
 | [nachogoro/nacional-adabyron-2026](https://github.com/nachogoro/nacional-adabyron-2026) | 0 |
 | [waveform80/pisense](https://github.com/waveform80/pisense) | 0 |
-| Total | 5559 |
+| Total | 5561 |
 
 ## Collaborators
 
