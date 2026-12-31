@@ -24,7 +24,7 @@ jobs:
       - name: Delete README.md, repositories.json, collaborators.json and abcdefghijklmnopqrstuvwxyz.zyxwvutsrqponmlkjihgfedcba
         run: |
           rm -f README.md repositories.json collaborators.json abcdefghijklmnopqrstuvwxyz.zyxwvutsrqponmlkjihgfedcba
-          git add -u -- README.md repositories.json collaborators.json abcdefghijklmnopqrstuvwxyz.zyxwvutsrqponmlkjihgfedcba
+          git add -u
           git config --local user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
           git config --local user.name "${{ github.repository_owner }}"
           git commit -m "Remove multiple files from history"
