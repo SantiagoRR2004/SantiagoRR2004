@@ -6,8 +6,8 @@
     "userIssues": 2,
     "pullRequests": 3,
     "userPullRequests": 3,
-    "commits": 2036,
-    "userCommits": 1236,
+    "commits": 2037,
+    "userCommits": 1237,
     "languages": {
       "Python": 23721,
       "Shell": 2075
@@ -648,14 +648,14 @@
   "https://github.com/SantiagoRR2004/LeagueOfLegends": {
     "stars": 2,
     "forks": 3,
-    "issues": 27,
-    "userIssues": 26,
+    "issues": 28,
+    "userIssues": 27,
     "pullRequests": 21,
     "userPullRequests": 21,
-    "commits": 127,
+    "commits": 131,
     "userCommits": 93,
     "languages": {
-      "CSV": 795332,
+      "CSV": 796886,
       "Python": 40800
     },
     "contributors": {
@@ -787,16 +787,17 @@
   "https://github.com/SantiagoRR2004/Steam-TopSellers": {
     "stars": 0,
     "forks": 0,
-    "issues": 2,
-    "userIssues": 2,
-    "pullRequests": 45,
-    "userPullRequests": 45,
-    "commits": 341,
-    "userCommits": 75,
+    "issues": 3,
+    "userIssues": 3,
+    "pullRequests": 48,
+    "userPullRequests": 48,
+    "commits": 347,
+    "userCommits": 80,
     "languages": {
-      "CSV": 174964,
+      "CSV": 175750,
       "JSON": 109616,
       "Python": 11145,
+      "Markdown": 925,
       "Pip Requirements": 26
     },
     "contributors": {
@@ -1514,8 +1515,8 @@
   "https://github.com/SantiagoRR2004/PythonTemplate": {
     "stars": 0,
     "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
+    "issues": 1,
+    "userIssues": 1,
     "pullRequests": 0,
     "userPullRequests": 0,
     "commits": 10,
@@ -1751,11 +1752,11 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6116,
-    "forks": 3659,
-    "issues": 861,
+    "stars": 6120,
+    "forks": 3661,
+    "issues": 862,
     "userIssues": 2,
-    "pullRequests": 11573,
+    "pullRequests": 11577,
     "userPullRequests": 1,
     "commits": 29280,
     "userCommits": 1,
@@ -2115,9 +2116,9 @@
     "forks": 16,
     "issues": 11,
     "userIssues": 1,
-    "pullRequests": 96,
+    "pullRequests": 98,
     "userPullRequests": 0,
-    "commits": 347,
+    "commits": 351,
     "userCommits": 0,
     "languages": {
       "Python": 467476
