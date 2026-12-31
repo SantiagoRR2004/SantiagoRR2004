@@ -1,0 +1,1848 @@
+{
+  "https://github.com/SantiagoRR2004/SantiagoRR2004": {
+    "stars": 1,
+    "forks": 2,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 3,
+    "userPullRequests": 3,
+    "commits": 2037,
+    "userCommits": 1237,
+    "languages": {
+      "Python": 23721,
+      "Shell": 2075
+    },
+    "contributors": {}
+  },
+  "https://github.com/SantiagoRR2004/Pokemon-Thesis": {
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 456,
+    "userCommits": 448,
+    "languages": {
+      "Python": 325916,
+      "TeX": 37273,
+      "Shell": 5875,
+      "JavaScript": 480
+    },
+    "contributors": {
+      "65916846": "actions-user",
+      "5877660": "dnolivieri",
+      "2330706": "milegroup"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Pokemon": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 360,
+    "userCommits": 359,
+    "languages": {
+      "Python": 309800,
+      "Shell": 5475
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/LucachuTW/IS-Grupo301": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 11,
+    "userIssues": 10,
+    "pullRequests": 1,
+    "userPullRequests": 0,
+    "commits": 338,
+    "userCommits": 182,
+    "languages": {
+      "PlantUML": 2969600,
+      "Python": 246943
+    },
+    "contributors": {
+      "116091640": "LucachuTW",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "151098525": "antiaasb",
+      "150857533": "antonoterof",
+      "118545875": "antonvm2004",
+      "147521218": "carlossaz9",
+      "148640382": "carmenvt7",
+      "132823629": "evvv0",
+      "113910598": "itsrobdev",
+      "150954220": "luciaavivero"
+    }
+  },
+  "https://github.com/SantiagoRR2004/GRIA-Questions": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 6,
+    "userPullRequests": 2,
+    "commits": 282,
+    "userCommits": 166,
+    "languages": {
+      "JSON": 706386,
+      "Text": 35149,
+      "Python": 14701,
+      "Markdown": 2705,
+      "Dotenv": 24,
+      "Pip Requirements": 9
+    },
+    "contributors": {
+      "146563007": "AdanAgr",
+      "116091640": "LucachuTW",
+      "62659701": "MiniX16",
+      "76734632": "Sergiooo0",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "116092074": "daor95",
+      "135325970": "deibis4211",
+      "114695520": "santipvz",
+      "148789530": "tomasrial46",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/AdaByron": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 46,
+    "userPullRequests": 46,
+    "commits": 173,
+    "userCommits": 158,
+    "languages": {
+      "Python": 71783,
+      "C++": 28587
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/PIC-book-exercise-docs": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 24,
+    "userPullRequests": 24,
+    "commits": 153,
+    "userCommits": 141,
+    "languages": {
+      "Shell": 2026
+    },
+    "contributors": {
+      "65916846": "actions-user",
+      "1798843": "irconde",
+      "63560596": "labbenchstudios"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APAU_BIO": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 191,
+    "userCommits": 140,
+    "languages": {
+      "Python": 679104
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "5877660": "dnolivieri"
+    }
+  },
+  "https://github.com/SantiagoRR2004/GRIA-TestCreator": {
+    "stars": 0,
+    "forks": 2,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 2,
+    "userPullRequests": 0,
+    "commits": 188,
+    "userCommits": 129,
+    "languages": {
+      "JavaScript": 48070,
+      "Python": 24003,
+      "HTML": 7469,
+      "CSS": 6845
+    },
+    "contributors": {
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "135325970": "deibis4211",
+      "114695520": "santipvz",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/MiiPlazaDecoder": {
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 134,
+    "userCommits": 119,
+    "languages": {
+      "Python": 69467
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Agentes": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 7,
+    "userIssues": 3,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 147,
+    "userCommits": 112,
+    "languages": {
+      "ASL": 122690,
+      "PlantUML": 4770,
+      "Java": 3946,
+      "Shell": 2679
+    },
+    "contributors": {
+      "150667501": "BraisFernandezCaride",
+      "116967182": "NicolGallo",
+      "65916846": "actions-user",
+      "117861842": "braisIA",
+      "116092074": "daor95",
+      "12997034": "jcgmoreno64",
+      "150940164": "samuelalvarez034",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Manga": {
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 109,
+    "userCommits": 108,
+    "languages": {
+      "CSV": 71617,
+      "Python": 40662
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 3,
+    "issues": 28,
+    "userIssues": 27,
+    "pullRequests": 21,
+    "userPullRequests": 21,
+    "commits": 131,
+    "userCommits": 93,
+    "languages": {
+      "CSV": 796886,
+      "Python": 40800
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "150667448": "Barandelaa",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Modules": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 106,
+    "userCommits": 92,
+    "languages": {
+      "Python": 87068
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/PIC-Java": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 32,
+    "userIssues": 32,
+    "pullRequests": 16,
+    "userPullRequests": 16,
+    "commits": 146,
+    "userCommits": 92,
+    "languages": {
+      "Java": 323528,
+      "Shell": 1159
+    },
+    "contributors": {
+      "65916846": "actions-user",
+      "63560596": "labbenchstudios"
+    }
+  },
+  "https://github.com/santipvz/PRO_I-Chatbot": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 161,
+    "userCommits": 91,
+    "languages": {
+      "Python": 12869
+    },
+    "contributors": {
+      "114821260": "MiguelSanromanRivero",
+      "65916846": "actions-user",
+      "114695520": "santipvz"
+    }
+  },
+  "https://github.com/SantiagoRR2004/ABIA-RubiksCube": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 101,
+    "userCommits": 85,
+    "languages": {
+      "Python": 102094
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "11855769": "danifg"
+    }
+  },
+  "https://github.com/SantiagoRR2004/LinkedinScraper": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 2,
+    "userPullRequests": 2,
+    "commits": 82,
+    "userCommits": 82,
+    "languages": {
+      "HTML": 8157137,
+      "Python": 74834,
+      "JSON": 20805,
+      "Pip Requirements": 95,
+      "INI": 51,
+      "Ignore List": 15
+    },
+    "contributors": {}
+  },
+  "https://github.com/SantiagoRR2004/PIC-Python": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 41,
+    "userIssues": 41,
+    "pullRequests": 13,
+    "userPullRequests": 13,
+    "commits": 121,
+    "userCommits": 82,
+    "languages": {
+      "Python": 324624,
+      "Shell": 1015
+    },
+    "contributors": {
+      "65916846": "actions-user",
+      "63560596": "labbenchstudios"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 3,
+    "userIssues": 3,
+    "pullRequests": 48,
+    "userPullRequests": 48,
+    "commits": 347,
+    "userCommits": 80,
+    "languages": {
+      "CSV": 175750,
+      "JSON": 109616,
+      "Python": 11145,
+      "Markdown": 925,
+      "Pip Requirements": 26
+    },
+    "contributors": {
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "529930": "Plagman",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "582974": "danieljennings",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
+    }
+  },
+  "https://github.com/SantiagoRR2004/PLN": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 102,
+    "userCommits": 74,
+    "languages": {
+      "Python": 85660
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "19648816": "yeraidm"
+    }
+  },
+  "https://github.com/SantiagoRR2004/WSEM": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 143,
+    "userCommits": 74,
+    "languages": {
+      "Java": 78468,
+      "Turtle": 18238,
+      "SPARQL": 11649,
+      "Shell": 1267
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "66303056": "mfgavilanes"
+    }
+  },
+  "https://github.com/SantiagoRR2004/English-IrregularVerbs": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 90,
+    "userCommits": 71,
+    "languages": {
+      "Python": 18765,
+      "JavaScript": 14151,
+      "CSS": 2896,
+      "HTML": 2861
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/MITEX": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 109,
+    "userCommits": 70,
+    "languages": {
+      "Python": 150164,
+      "Shell": 762
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "57989328": "d-candal"
+    }
+  },
+  "https://github.com/santipvz/IC-Threads": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 75,
+    "userCommits": 69,
+    "languages": {
+      "Python": 7045,
+      "Shell": 538
+    },
+    "contributors": {
+      "114821260": "MiguelSanromanRivero",
+      "65916846": "actions-user",
+      "111541607": "lborrajo",
+      "70293484": "macarracedo",
+      "114695520": "santipvz"
+    }
+  },
+  "https://github.com/SantiagoRR2004/VIAR": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 145,
+    "userCommits": 67,
+    "languages": {
+      "Python": 2069147,
+      "TeX": 23903,
+      "C++": 7275,
+      "Shell": 851,
+      "CMake": 369
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "5877660": "dnolivieri",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/RAIN-StringTuner": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 86,
+    "userCommits": 65,
+    "languages": {
+      "Python": 78649
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Hackathon-EY": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 74,
+    "userCommits": 64,
+    "languages": {
+      "Python": 49840
+    },
+    "contributors": {
+      "147416187": "JoyBoy-IA",
+      "65916846": "actions-user",
+      "114695520": "santipvz"
+    }
+  },
+  "https://github.com/SantiagoRR2004/RI": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 124,
+    "userCommits": 64,
+    "languages": {
+      "Jupyter Notebook": 450885,
+      "Python": 54934
+    },
+    "contributors": {
+      "127146145": "ErikFigueiral",
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "66303056": "mfgavilanes"
+    }
+  },
+  "https://github.com/SantiagoRR2004/SIRE-Ada": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 78,
+    "userCommits": 60,
+    "languages": {
+      "Ada": 86542
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "66303056": "mfgavilanes"
+    }
+  },
+  "https://github.com/SantiagoRR2004/pythocron": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 56,
+    "userCommits": 50,
+    "languages": {
+      "Python": 9733,
+      "Shell": 625
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/GRIA-Optativas": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 52,
+    "userCommits": 48,
+    "languages": {
+      "Python": 16566,
+      "HTML": 5290
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/SIEX-CBR": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 63,
+    "userCommits": 47,
+    "languages": {
+      "Python": 56736
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/SantiagoRR2004/SIRE-Lustre": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 1,
+    "userPullRequests": 1,
+    "commits": 61,
+    "userCommits": 45,
+    "languages": {
+      "Haskell": 19397,
+      "C": 6509,
+      "Shell": 2510
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "66303056": "mfgavilanes"
+    }
+  },
+  "https://github.com/SantiagoRR2004/MITEX-Steam": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 2,
+    "userIssues": 2,
+    "pullRequests": 1,
+    "userPullRequests": 1,
+    "commits": 69,
+    "userCommits": 43,
+    "languages": {
+      "Python": 69832,
+      "Shell": 450,
+      "JSON": 143
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "57989328": "d-candal",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/SIEX-RAG": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 52,
+    "userCommits": 42,
+    "languages": {
+      "Python": 19919
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/SantiagoRR2004/ALF-Chusco": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 59,
+    "userCommits": 41,
+    "languages": {
+      "Yacc": 39103,
+      "Lex": 15942,
+      "C": 1716,
+      "Makefile": 374
+    },
+    "contributors": {
+      "62116670": "CristinaOC",
+      "76734632": "Sergiooo0"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APS-WiFiSniffer": {
+    "stars": 2,
+    "forks": 0,
+    "issues": 6,
+    "userIssues": 5,
+    "pullRequests": 1,
+    "userPullRequests": 0,
+    "commits": 62,
+    "userCommits": 41,
+    "languages": {
+      "C": 15303,
+      "C++": 13289,
+      "JavaScript": 9797
+    },
+    "contributors": {
+      "116091640": "LucachuTW",
+      "65916846": "actions-user",
+      "116092074": "daor95",
+      "26049425": "ebalvis",
+      "135229051": "kaisernico111",
+      "114695520": "santipvz",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/BackgroundChanger": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 43,
+    "userCommits": 38,
+    "languages": {
+      "Python": 10123,
+      "Shell": 569
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APAU_II-FineTuning": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 59,
+    "userCommits": 37,
+    "languages": {
+      "Python": 61064,
+      "Shell": 1380
+    },
+    "contributors": {
+      "116967182": "NicolGallo",
+      "65916846": "actions-user",
+      "116092074": "daor95",
+      "2480261": "sdocio",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/SantiagoRR2004.github.io": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 36,
+    "userCommits": 36,
+    "languages": {
+      "JavaScript": 39146,
+      "HTML": 852,
+      "robots.txt": 25
+    },
+    "contributors": {}
+  },
+  "https://github.com/SantiagoRR2004/AwardPredictions": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 6,
+    "userIssues": 6,
+    "pullRequests": 8,
+    "userPullRequests": 8,
+    "commits": 41,
+    "userCommits": 34,
+    "languages": {
+      "Python": 7234,
+      "HTML": 7029
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Hackathon": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 1,
+    "userPullRequests": 0,
+    "commits": 63,
+    "userCommits": 34,
+    "languages": {
+      "Python": 33216,
+      "Shell": 2985
+    },
+    "contributors": {
+      "65916846": "actions-user",
+      "116092074": "daor95",
+      "116091929": "usbt0p"
+    }
+  },
+  "https://github.com/SantiagoRR2004/ABIA-Connect4": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 40,
+    "userCommits": 33,
+    "languages": {
+      "Java": 49445
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "11855769": "danifg"
+    }
+  },
+  "https://github.com/SantiagoRR2004/CIN-Deepfakes": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 31,
+    "userCommits": 30,
+    "languages": {
+      "Shell": 7575,
+      "Python": 2254
+    },
+    "contributors": {
+      "146563007": "AdanAgr"
+    }
+  },
+  "https://github.com/Sergiooo0/SIEX-CLIPS": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 48,
+    "userCommits": 28,
+    "languages": {
+      "CLIPS": 38283,
+      "Python": 6828,
+      "Batchfile": 233
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/LucachuTW/CARDS-PokemonPocket-scrapper": {
+    "stars": 47,
+    "forks": 10,
+    "issues": 8,
+    "userIssues": 7,
+    "pullRequests": 7,
+    "userPullRequests": 4,
+    "commits": 74,
+    "userCommits": 26,
+    "languages": {
+      "Python": 30291
+    },
+    "contributors": {
+      "116091640": "LucachuTW",
+      "65916846": "actions-user",
+      "53957795": "chase-manning",
+      "40212940": "da1pi2"
+    }
+  },
+  "https://github.com/SantiagoRR2004/MD-Combinations": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 31,
+    "userCommits": 24,
+    "languages": {
+      "Python": 7406
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "118545875": "antonvm2004",
+      "116092027": "fedellor",
+      "114695520": "santipvz"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APAU_II-KMeans": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 25,
+    "userCommits": 20,
+    "languages": {
+      "Python": 11765
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "2480261": "sdocio"
+    }
+  },
+  "https://github.com/SantiagoRR2004/RCR-RBS": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 28,
+    "userCommits": 20,
+    "languages": {
+      "Prolog": 20564,
+      "Makefile": 24
+    },
+    "contributors": {
+      "76734632": "Sergiooo0"
+    }
+  },
+  "https://github.com/SantiagoRR2004/CIN-Malware": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 27,
+    "userCommits": 19,
+    "languages": {
+      "Python": 12417,
+      "Shell": 786
+    },
+    "contributors": {
+      "146563007": "AdanAgr",
+      "65916846": "actions-user",
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APAU_II-Clustering": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 31,
+    "userCommits": 17,
+    "languages": {
+      "Python": 12675
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "2480261": "sdocio"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Statistics-Exercises": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 18,
+    "userCommits": 17,
+    "languages": {
+      "R": 35286
+    },
+    "contributors": {
+      "198917613": "TomasCotos"
+    }
+  },
+  "https://github.com/SantiagoRR2004/CIN-Biometry": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 20,
+    "userCommits": 16,
+    "languages": {
+      "Python": 10180
+    },
+    "contributors": {
+      "146563007": "AdanAgr",
+      "65916846": "actions-user",
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Auria-Expansion": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 14,
+    "userCommits": 12,
+    "languages": {
+      "Python": 11697,
+      "Shell": 107
+    },
+    "contributors": {
+      "188308680": "AuriaTechnologies",
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/DuarteFernandezPineiro/NASA-project": {
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 15,
+    "userPullRequests": 3,
+    "commits": 47,
+    "userCommits": 10,
+    "languages": {
+      "CSV": 208903,
+      "Markdown": 53715,
+      "Python": 33454,
+      "JavaScript": 29317,
+      "JSON": 269,
+      "Dotenv": 42,
+      "Pip Requirements": 19
+    },
+    "contributors": {
+      "117306381": "DuarteFernandezPineiro",
+      "148640382": "carmenvt7",
+      "135325970": "deibis4211",
+      "148789530": "tomasrial46"
+    }
+  },
+  "https://github.com/SantiagoRR2004/NASA": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 10,
+    "userCommits": 9,
+    "languages": {
+      "Python": 5336,
+      "Markdown": 2976,
+      "Pip Requirements": 44
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/PythonTemplate": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 10,
+    "userCommits": 9,
+    "languages": {
+      "Pip Requirements": 5
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Backgrounds": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 8,
+    "userCommits": 8,
+    "languages": {
+      "Shell": 988,
+      "Python": 694
+    },
+    "contributors": {}
+  },
+  "https://github.com/SantiagoRR2004/BocoBot": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 16,
+    "userCommits": 8,
+    "languages": {
+      "Python": 12869,
+      "Shell": 4384
+    },
+    "contributors": {
+      "147416187": "JoyBoy-IA",
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Statistics-Football": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 9,
+    "userCommits": 8,
+    "languages": {
+      "R": 5043
+    },
+    "contributors": {
+      "198917613": "TomasCotos"
+    }
+  },
+  "https://github.com/SantiagoRR2004/APAU_II-AssociationRules": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 11,
+    "userCommits": 7,
+    "languages": {
+      "Python": 9730
+    },
+    "contributors": {
+      "76734632": "Sergiooo0",
+      "65916846": "actions-user",
+      "2480261": "sdocio"
+    }
+  },
+  "https://github.com/SantiagoRR2004/Statistics-NaiveBayes": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 8,
+    "userCommits": 7,
+    "languages": {
+      "R": 7561
+    },
+    "contributors": {
+      "198917613": "TomasCotos"
+    }
+  },
+  "https://github.com/SantiagoRR2004/LustreTemplate": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 6,
+    "userCommits": 6,
+    "languages": {
+      "Shell": 1348
+    },
+    "contributors": {}
+  },
+  "https://github.com/SantiagoRR2004/Route-66": {
+    "stars": 2,
+    "forks": 2,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 9,
+    "userPullRequests": 8,
+    "commits": 11,
+    "userCommits": 6,
+    "languages": {},
+    "contributors": {
+      "159004221": "AdrielRC05",
+      "104146973": "Nuno2002",
+      "73223067": "susoferreira"
+    }
+  },
+  "https://github.com/SantiagoRR2004/TIC_II-GameAndWatch": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 6,
+    "userCommits": 5,
+    "languages": {
+      "Python": 15252
+    },
+    "contributors": {
+      "65916846": "actions-user"
+    }
+  },
+  "https://github.com/SantiagoRR2004/skills-introduction-to-github": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 3,
+    "userPullRequests": 1,
+    "commits": 11,
+    "userCommits": 3,
+    "languages": {},
+    "contributors": {
+      "41898282": "github-actions[bot]"
+    }
+  },
+  "https://github.com/hsahovic/poke-env": {
+    "stars": 548,
+    "forks": 146,
+    "issues": 291,
+    "userIssues": 5,
+    "pullRequests": 683,
+    "userPullRequests": 5,
+    "commits": 1423,
+    "userCommits": 3,
+    "languages": {
+      "Python": 876801,
+      "HTML": 5603,
+      "Shell": 2113
+    },
+    "contributors": {
+      "58889866": "AFumis",
+      "15002448": "BaiqingL",
+      "9001941": "Benjamin-Etheredge",
+      "13490018": "BrunoMNDantas",
+      "106555015": "DanieleDataMasters",
+      "10923695": "Dr-Hughes",
+      "91150060": "EhteshamSid",
+      "82184604": "MatteoH2O1999",
+      "28374593": "TVFLabs",
+      "5883769": "TheRoyalTnetennba",
+      "97079030": "VolundrAI",
+      "17132214": "acxz",
+      "10437649": "akashsara",
+      "50247523": "cameronangliss",
+      "8413475": "caymansimpson",
+      "11090059": "darrenswhite",
+      "27856297": "dependabot-preview[bot]",
+      "49699333": "dependabot[bot]",
+      "38857533": "dmizr",
+      "41898282": "github-actions[bot]",
+      "66328126": "gstvschlz",
+      "25432355": "hsahovic",
+      "140982580": "jkim2729",
+      "33169711": "kodecreer",
+      "101541421": "lcgabaldon",
+      "25304649": "pmariglia",
+      "284215085": "pratyu2h",
+      "79295644": "raywcm",
+      "30420527": "shrianshChari",
+      "38109359": "szymonWojdat",
+      "4717005": "uduse"
+    }
+  },
+  "https://github.com/rubenfb23/AutoPaperwork": {
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 4,
+    "userPullRequests": 2,
+    "commits": 29,
+    "userCommits": 3,
+    "languages": {
+      "Python": 15047
+    },
+    "contributors": {
+      "70293484": "macarracedo",
+      "98909961": "rubenfb23"
+    }
+  },
+  "https://github.com/SantiagoRR2004/OpMa": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 2,
+    "userCommits": 2,
+    "languages": {
+      "Python": 100577,
+      "TeX": 5821
+    },
+    "contributors": {}
+  },
+  "https://github.com/smogon/pokemon-showdown": {
+    "stars": 6120,
+    "forks": 3661,
+    "issues": 862,
+    "userIssues": 2,
+    "pullRequests": 11577,
+    "userPullRequests": 1,
+    "commits": 29280,
+    "userCommits": 1,
+    "languages": {
+      "TypeScript": 37105698,
+      "JavaScript": 1753122,
+      "Python": 1109,
+      "HTML": 1063,
+      "CSS": 351,
+      "Shell": 302,
+      "Procfile": 32
+    },
+    "contributors": {
+      "3511593": "051",
+      "64492102": "1Mitsuki",
+      "19916401": "1Nactive",
+      "34448239": "ABC-Dragon-Buster",
+      "45981036": "ACakeWearingAHat",
+      "5686480": "ALAKTORN",
+      "39522426": "ALUMNOAT",
+      "58618281": "AeonicX7",
+      "84515713": "AlexMMcConnell",
+      "38503501": "Alexander489",
+      "17515494": "AnaRitaTorres",
+      "6520909": "Andi-Wang",
+      "16955369": "AndrewGoncel",
+      "6897624": "AndrioCelos",
+      "56906084": "AnnikaCodes",
+      "1105113": "Antar1011",
+      "5761930": "Arcticblast",
+      "127136479": "ArsenalArceus",
+      "216277": "Artifice",
+      "4457584": "Asheviere",
+      "1657738": "Atarakshia",
+      "8411147": "Audiosurfer",
+      "12387820": "AustinXII",
+      "12772951": "BlazingAura",
+      "62492805": "Bobsican",
+      "79235689": "BreadLoeuf",
+      "8051411": "Bryan-0",
+      "29314089": "CK-Yong",
+      "23428099": "CTCC1",
+      "13544688": "CameronClarry",
+      "44328189": "Cantius",
+      "50538166": "CasualPokePlayer",
+      "248778": "CatTrinket",
+      "104919647": "Caznovia",
+      "77862536": "Celestia74",
+      "22896712": "CheeseMuffin",
+      "82059215": "Chessking345",
+      "93556823": "ChloeNixon",
+      "58138790": "Claire238",
+      "116038499": "Clastia",
+      "16931377": "ClaudiuBancos",
+      "16979554": "ColeFrench",
+      "149716875": "CompWhiz",
+      "4998519": "Cosym",
+      "7791673": "Cranham",
+      "7319236": "CrestfallPS",
+      "24979820": "Cureja",
+      "23667022": "DaWoblefet",
+      "3052691": "DanUgore",
+      "4999269": "DaniGerr",
+      "64982718": "DarkPhoenix911",
+      "45193464": "Dawnofares",
+      "75383276": "DayanYT",
+      "20971990": "DeathlyPlays",
+      "24208129": "DieterReinert",
+      "86363603": "Dirain1700",
+      "17451256": "Distrib-ps",
+      "9113470": "Djangofs",
+      "61124662": "DoctorTeuz",
+      "165947742": "DorronSmogon",
+      "65406334": "Dr-Thop",
+      "6901702": "DragonBean",
+      "16703764": "DragonWhale",
+      "4009007": "DylanSp",
+      "10578138": "EeveeGeneral",
+      "8291286": "EienSeiryuu",
+      "79069976": "Elitemagikarp",
+      "196975327": "Emikatana",
+      "5044426": "EnPassant4264",
+      "1747346": "Enigami",
+      "17015543": "Eric-w-H",
+      "56415221": "EternalRisen",
+      "67931795": "EvGym",
+      "19517919": "EvezaGit",
+      "26160018": "EyanZ",
+      "109841009": "EyeOfAtlas",
+      "38670231": "Ezaphs",
+      "1996138": "Felk",
+      "25151198": "FeluciaPS",
+      "44883711": "Flametix",
+      "60916603": "Flethan",
+      "3886592": "Freigeist",
+      "72151514": "GabrielDSS0",
+      "70009481": "Garbodor",
+      "28391174": "GeoDaz",
+      "25125489": "Ghoulean",
+      "69474797": "Giagantic",
+      "35176230": "Glazelf",
+      "38008631": "Gligar",
+      "26250607": "GraillLord",
+      "1907804": "GreatSage",
+      "89315619": "GregLyons",
+      "13103397": "Hawkiee",
+      "71267054": "HematiteH2O",
+      "20893112": "HiTechFlufi",
+      "827830": "Hidden50",
+      "96159984": "HisuianZoroark",
+      "11671268": "HoeenCoder",
+      "1281356": "Honko",
+      "5616968": "Hugendugen",
+      "33085835": "ISenseAura",
+      "180553713": "Imperial241",
+      "21147712": "InAShellnut",
+      "102001461": "InkyDarkBird",
+      "5750161": "InvalidDN",
+      "11675695": "Irraquated",
+      "186186408": "JCLH-ETS",
+      "943031": "Jakilutra",
+      "2058763": "Jay2645",
+      "105767997": "Jimmy-Hendrix",
+      "3244216": "Joimer",
+      "34197615": "Kaiepi",
+      "32044378": "Karthik99999",
+      "103935710": "KennedyLFC",
+      "44501237": "Knos01",
+      "11083252": "KrisXV",
+      "1817838": "Langur88",
+      "5649306": "Layell",
+      "24732684": "LegoFigure11",
+      "23666482": "Lionyx",
+      "30205550": "Lusamine",
+      "2964812": "MJB47",
+      "1645989": "Marty-D",
+      "4866817": "MathyFurret",
+      "4561175": "MegaMissingno",
+      "4326661": "Menace13",
+      "23110363": "Merritty",
+      "7800801": "MonoHearted",
+      "6477435": "Morfent",
+      "74125580": "MrSableye",
+      "50798418": "MudBean5277",
+      "19177221": "Mystifi",
+      "8585751": "NaniMan",
+      "7493105": "Niadevv",
+      "7720032": "NickMP",
+      "5535378": "Nineage",
+      "2656723": "Nixola",
+      "54009001": "Nolnis",
+      "53575743": "Ocean-ey",
+      "87488710": "Oldenmw",
+      "47669599": "PartMan7",
+      "3707824": "Pikachuun",
+      "10423892": "QuiteQuiet",
+      "8546759": "QxC4eva",
+      "276170667": "RJello",
+      "6467108": "Redew",
+      "1542754": "RisingDusk",
+      "105902454": "Runoisch",
+      "95595707": "RustySheriffBadge",
+      "51201292": "RyotaMitaraiWeb",
+      "51623111": "SSlayer9",
+      "12500361": "SadisticMystic",
+      "7467006": "SaintCoke",
+      "21260290": "ScarfWynaut",
+      "203041230": "Schmiggle649",
+      "66154904": "Seerd",
+      "36418502": "ShiraTheMogul",
+      "13453363": "ShivaD173",
+      "24725521": "Sipanale",
+      "4925744": "Slayer95",
+      "33839844": "Snaq-PS",
+      "17573352": "Soku-Hi",
+      "7889474": "SolarisFox",
+      "42703201": "Soul-8691",
+      "179955371": "Spammernoob69",
+      "19758381": "Spandamn",
+      "165436526": "Sunny-Krys",
+      "4271522": "TalkTakesTime",
+      "95596011": "Tarrembeau",
+      "116454633": "TehTayTeh",
+      "7063969": "Tempoanon",
+      "14843149": "Teremiare",
+      "1627001": "TheImmortal",
+      "364028": "TheIronDev",
+      "23715237": "TheRealQuote",
+      "24997441": "TheTiksiBranch",
+      "78443243": "Thinkerino",
+      "29032443": "Timbuktu22",
+      "78560693": "Timman47",
+      "50280402": "Tmi489",
+      "73961857": "TomOfTomKat",
+      "4062143": "ToucheSir",
+      "65974506": "Tree69420",
+      "5890496": "Treecko",
+      "187360786": "TurboRx",
+      "6225365": "Vacate",
+      "207387247": "VannAccessible",
+      "98419271": "VertigoXY",
+      "43382124": "Vinayak-Shukla",
+      "6686964": "VineST",
+      "160420881": "ViokerGH",
+      "13051425": "Volco",
+      "6253896": "Wazbat",
+      "43294696": "WeWuzNidokangz",
+      "12873646": "WifiLatency",
+      "16952077": "XpRienzo",
+      "53023564": "Yoshiblaze",
+      "24259287": "Yoshizilla315",
+      "58093734": "ZardMX",
+      "551184": "Zarel",
+      "19515381": "ZestOfLife",
+      "12852715": "Zipzapadam",
+      "46407320": "Zoroark24",
+      "7078074": "Zrp200",
+      "72260207": "aQrator",
+      "3230575": "abrambleninja",
+      "62784122": "acasualmemelord",
+      "18681232": "adrivrie",
+      "336112223": "afairy-smogon",
+      "8976828": "alchzh",
+      "80102738": "andrebastosdias",
+      "7349743": "antemortem",
+      "17220860": "architdate",
+      "6027117": "ascriptmaster",
+      "5814184": "asgdf",
+      "15160343": "asingh04",
+      "9887589": "augmt",
+      "6608013": "aviettran",
+      "54006944": "ayiadvance",
+      "147186106": "bakelando",
+      "73726151": "benstensen",
+      "3633212": "bgottlob",
+      "8357867": "bgsamm",
+      "152201923": "bingingem",
+      "3125": "bmelts",
+      "90427341": "bpleahey",
+      "7003889": "brandongeren",
+      "8209624": "cadaeic",
+      "16688544": "cantsay",
+      "193664167": "cat-colon-three",
+      "508485": "cathyjf",
+      "22939689": "charizard8888",
+      "67130400": "cheesetheorange",
+      "87151696": "choudhary-archit",
+      "13422106": "cooshaug",
+      "58270741": "den13501",
+      "39346736": "dhw0",
+      "84290266": "dot-Comfey",
+      "278894": "earljoves",
+      "11080850": "esnard",
+      "4078549": "ewilden",
+      "36804393": "franciscoatwi",
+      "16299049": "gamut-was-taken",
+      "174908417": "gastlies",
+      "11969863": "glacialcascade",
+      "4516243": "glopso",
+      "19335059": "hammer798",
+      "30803341": "harbar20",
+      "7896469": "henderkes",
+      "40275173": "henriquebonfim",
+      "174087450": "herstories",
+      "14114822": "hvk3",
+      "2133355": "ibojangles",
+      "11198349": "iceblinkluck",
+      "221444309": "iforgetwhyimhere",
+      "79044321": "im-tofa",
+      "26339447": "iscke",
+      "15915901": "ivanlonel",
+      "5503625": "jas61292",
+      "31784624": "jcheng412",
+      "20179510": "jmclemo6",
+      "88639923": "kabilapok",
+      "135936845": "ken-ps",
+      "23617175": "kittenchilly",
+      "1522164": "kotarou3",
+      "180724454": "larry-the-table-guy",
+      "72168466": "lgpe",
+      "5566068": "littlefoot22",
+      "115855253": "livid-washed",
+      "35576252": "lod-0",
+      "6276919": "lucasgurney",
+      "5705000": "mal20k",
+      "64928236": "mann170296",
+      "49593536": "mia-pi-git",
+      "6168311": "migetno1",
+      "357098714": "misscrisis",
+      "201664516": "missshowdown",
+      "247721": "monsanto",
+      "4626623": "moraesfire",
+      "78108539": "motogp-bit",
+      "281806152": "mrs-crisis",
+      "11069127": "n10sit",
+      "3691319": "nmodi",
+      "19805233": "notgull",
+      "362436006": "omarion18",
+      "146032480": "onetheia",
+      "61611109": "pacmanboss256",
+      "67389798": "palt0",
+      "5314189": "panpawn",
+      "1301304": "patrickroberts",
+      "44099555": "pauliwag",
+      "4651723": "piiiikachuuu",
+      "22734086": "pokemonvortex",
+      "202991263": "prunyy",
+      "21160928": "pyuk-bot",
+      "173412551": "quziel",
+      "15847359": "r0730",
+      "38227348": "raduology",
+      "2404098": "rissole",
+      "14946102": "ronmonga",
+      "145600579": "rorypfister",
+      "100055739": "ryr4242",
+      "51528076": "sbdh11",
+      "117249": "scheibo",
+      "9142425": "scoopapa",
+      "29054302": "semihyagli",
+      "92229600": "sexy90gxebattlefactoryplayer",
+      "11814486": "shanghaii",
+      "30420527": "shrianshChari",
+      "47090312": "singiamtel",
+      "6309262": "sirDonovan",
+      "48526201": "sirKiraUzumaki",
+      "145735785": "slainey",
+      "2375161": "smudgerox",
+      "6841705": "sobolews",
+      "7269774": "sparktrain",
+      "22671335": "sparkyneko",
+      "21212618": "spekss",
+      "48666": "strager",
+      "1297598": "sugar700",
+      "80187016": "sunnytangg",
+      "32081114": "supermii2",
+      "252378604": "surfnWOB",
+      "46607042": "swordfishtr",
+      "555003": "taylor1791",
+      "1637916": "te1",
+      "31071116": "thejetou",
+      "83502726": "thekee04",
+      "281433189": "thetrueltaker",
+      "24866009": "tmagicturtle",
+      "156557343": "uhBella",
+      "13849513": "urkerab",
+      "24277518": "vivapuffs",
+      "3069082": "wfyoung",
+      "3474601": "xCrystal",
+      "67566788": "xMarcell",
+      "47942311": "yghdj",
+      "351023": "yuzeh",
+      "74513850": "zgeorgecsat"
+    }
+  },
+  "https://github.com/PocketDecks/pokemon-tcg-pocket-cards": {
+    "stars": 144,
+    "forks": 16,
+    "issues": 11,
+    "userIssues": 1,
+    "pullRequests": 98,
+    "userPullRequests": 0,
+    "commits": 351,
+    "userCommits": 0,
+    "languages": {
+      "Python": 467476
+    },
+    "contributors": {
+      "48692915": "Polyphian",
+      "62150513": "abaker93",
+      "681982": "bitmaybewise",
+      "93532238": "ch1coon",
+      "53957795": "chase-manning",
+      "57640182": "leonid-dalin",
+      "65452054": "nathanrboyer"
+    }
+  },
+  "https://github.com/esei-si-dagss/tasador-24": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 0,
+    "userIssues": 0,
+    "pullRequests": 1,
+    "userPullRequests": 1,
+    "commits": 10,
+    "userCommits": 0,
+    "languages": {
+      "Python": 18084
+    },
+    "contributors": {
+      "6004566": "ribadas-uvigo"
+    }
+  },
+  "https://github.com/marcelpanse/tcg-pocket-collection-tracker": {
+    "stars": 160,
+    "forks": 51,
+    "issues": 290,
+    "userIssues": 1,
+    "pullRequests": 757,
+    "userPullRequests": 0,
+    "commits": 880,
+    "userCommits": 0,
+    "languages": {
+      "TypeScript": 528502,
+      "PLpgSQL": 11992,
+      "JavaScript": 11399,
+      "HTML": 3660,
+      "CSS": 1965
+    },
+    "contributors": {
+      "15808247": "1vcian",
+      "128099321": "Bilhalv",
+      "90636205": "Ceabta",
+      "77793898": "CorentinGouil",
+      "23654548": "Fischa7",
+      "85681227": "JS2K8",
+      "173207727": "LandDar",
+      "18427765": "MarkoOleksiyenko",
+      "201633802": "PlayInKetchup",
+      "130557846": "RubenJavierBachoAlarcon",
+      "4228398": "SpyderHunter03",
+      "38354616": "StephenAloche",
+      "88334930": "WickiRiama",
+      "15209405": "afu-dev",
+      "18624067": "amoreaulemay",
+      "94017614": "aredmondd",
+      "33298582": "dahbar",
+      "49699333": "dependabot[bot]",
+      "242843530": "diegomarnie",
+      "161369871": "google-labs-jules[bot]",
+      "10010793": "graylewis",
+      "29665730": "greg19",
+      "45013509": "gregormaclaine",
+      "368592": "javijec",
+      "73377131": "jejnaj",
+      "418984": "marcelpanse",
+      "68415033": "mkslzk",
+      "34892045": "mpierrez",
+      "25161825": "msilvestro",
+      "17156492": "nicolasfeyer",
+      "114663850": "rexwithluv",
+      "54109737": "robertfoster550",
+      "26685927": "rohitaryan2211",
+      "38170967": "sanshigo345",
+      "35088073": "sduke1848",
+      "11285209": "stoleas",
+      "72457864": "thundermage117",
+      "42297204": "utkarshraj11",
+      "153860469": "velinakennedy",
+      "180430210": "vmdumont93"
+    }
+  },
+  "https://github.com/nachogoro/nacional-adabyron-2026": {
+    "stars": 6,
+    "forks": 1,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 2,
+    "userPullRequests": 0,
+    "commits": 23,
+    "userCommits": 0,
+    "languages": {
+      "C++": 34621,
+      "Python": 4351
+    },
+    "contributors": {
+      "157033608": "damarreb",
+      "15671779": "nachogoro"
+    }
+  },
+  "https://github.com/waveform80/pisense": {
+    "stars": 7,
+    "forks": 3,
+    "issues": 5,
+    "userIssues": 1,
+    "pullRequests": 2,
+    "userPullRequests": 0,
+    "commits": 201,
+    "userCommits": 0,
+    "languages": {
+      "Python": 223044,
+      "Makefile": 6605
+    },
+    "contributors": {
+      "1076190": "waveform80"
+    }
+  }
+}
