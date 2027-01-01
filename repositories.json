@@ -232,38 +232,6 @@
       "65916846": "actions-user"
     }
   },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 3,
-    "issues": 28,
-    "userIssues": 27,
-    "pullRequests": 22,
-    "userPullRequests": 22,
-    "commits": 135,
-    "userCommits": 96,
-    "languages": {
-      "CSV": 796886,
-      "Python": 40926
-    },
-    "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "150667448": "Barandelaa",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
-      "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
-    }
-  },
   "https://github.com/SantiagoRR2004/Modules": {
     "stars": 0,
     "forks": 0,
@@ -316,6 +284,38 @@
       "114695520": "santipvz"
     }
   },
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 3,
+    "issues": 29,
+    "userIssues": 28,
+    "pullRequests": 23,
+    "userPullRequests": 23,
+    "commits": 111,
+    "userCommits": 88,
+    "languages": {
+      "CSV": 796886,
+      "Python": 40926
+    },
+    "contributors": {
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "150667448": "Barandelaa",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
+      "65916846": "actions-user",
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
+    }
+  },
   "https://github.com/SantiagoRR2004/ABIA-RubiksCube": {
     "stars": 0,
     "forks": 0,
@@ -339,8 +339,8 @@
     "forks": 0,
     "issues": 4,
     "userIssues": 4,
-    "pullRequests": 49,
-    "userPullRequests": 49,
+    "pullRequests": 50,
+    "userPullRequests": 50,
     "commits": 351,
     "userCommits": 83,
     "languages": {
@@ -420,6 +420,21 @@
       "19648816": "yeraidm"
     }
   },
+  "https://github.com/SantiagoRR2004/SantiagoRR2004": {
+    "stars": 1,
+    "forks": 2,
+    "issues": 4,
+    "userIssues": 4,
+    "pullRequests": 5,
+    "userPullRequests": 5,
+    "commits": 74,
+    "userCommits": 74,
+    "languages": {
+      "Python": 23721,
+      "Shell": 2075
+    },
+    "contributors": {}
+  },
   "https://github.com/SantiagoRR2004/WSEM": {
     "stars": 0,
     "forks": 0,
@@ -440,21 +455,6 @@
       "65916846": "actions-user",
       "66303056": "mfgavilanes"
     }
-  },
-  "https://github.com/SantiagoRR2004/SantiagoRR2004": {
-    "stars": 1,
-    "forks": 2,
-    "issues": 4,
-    "userIssues": 4,
-    "pullRequests": 5,
-    "userPullRequests": 5,
-    "commits": 73,
-    "userCommits": 73,
-    "languages": {
-      "Python": 23721,
-      "Shell": 2075
-    },
-    "contributors": {}
   },
   "https://github.com/SantiagoRR2004/English-IrregularVerbs": {
     "stars": 0,
@@ -1071,24 +1071,6 @@
       "65916846": "actions-user"
     }
   },
-  "https://github.com/SantiagoRR2004/PythonTemplate": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 1,
-    "userIssues": 1,
-    "pullRequests": 0,
-    "userPullRequests": 0,
-    "commits": 12,
-    "userCommits": 12,
-    "languages": {
-      "JSON": 2863,
-      "YAML": 2315,
-      "Git Attributes": 187,
-      "Ignore List": 18,
-      "Pip Requirements": 5
-    },
-    "contributors": {}
-  },
   "https://github.com/DuarteFernandezPineiro/NASA-project": {
     "stars": 1,
     "forks": 0,
@@ -1113,6 +1095,24 @@
       "135325970": "deibis4211",
       "148789530": "tomasrial46"
     }
+  },
+  "https://github.com/SantiagoRR2004/PythonTemplate": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 0,
+    "userPullRequests": 0,
+    "commits": 10,
+    "userCommits": 10,
+    "languages": {
+      "JSON": 2863,
+      "YAML": 2315,
+      "Git Attributes": 184,
+      "Ignore List": 18,
+      "Pip Requirements": 5
+    },
+    "contributors": {}
   },
   "https://github.com/SantiagoRR2004/NASA": {
     "stars": 0,
@@ -1246,6 +1246,27 @@
       "73223067": "susoferreira"
     }
   },
+  "https://github.com/SantiagoRR2004/skills-introduction-to-github": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 1,
+    "userIssues": 1,
+    "pullRequests": 4,
+    "userPullRequests": 3,
+    "commits": 15,
+    "userCommits": 6,
+    "languages": {
+      "Markdown": 15707,
+      "YAML": 11191,
+      "Text": 1061,
+      "Ignore List": 444,
+      "Git Attributes": 184
+    },
+    "contributors": {
+      "49699333": "dependabot[bot]",
+      "41898282": "github-actions[bot]"
+    }
+  },
   "https://github.com/SantiagoRR2004/TIC_II-GameAndWatch": {
     "stars": 0,
     "forks": 0,
@@ -1262,26 +1283,12 @@
       "65916846": "actions-user"
     }
   },
-  "https://github.com/SantiagoRR2004/skills-introduction-to-github": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "userIssues": 0,
-    "pullRequests": 3,
-    "userPullRequests": 1,
-    "commits": 11,
-    "userCommits": 3,
-    "languages": {},
-    "contributors": {
-      "41898282": "github-actions[bot]"
-    }
-  },
   "https://github.com/hsahovic/poke-env": {
     "stars": 548,
-    "forks": 146,
+    "forks": 147,
     "issues": 292,
     "userIssues": 5,
-    "pullRequests": 683,
+    "pullRequests": 684,
     "userPullRequests": 5,
     "commits": 1423,
     "userCommits": 3,
@@ -1359,15 +1366,15 @@
   "https://github.com/smogon/pokemon-showdown": {
     "stars": 6122,
     "forks": 3662,
-    "issues": 862,
+    "issues": 863,
     "userIssues": 2,
-    "pullRequests": 11579,
+    "pullRequests": 11595,
     "userPullRequests": 1,
-    "commits": 29280,
+    "commits": 29299,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37105698,
-      "JavaScript": 1753122,
+      "TypeScript": 37107058,
+      "JavaScript": 1763056,
       "Python": 1109,
       "HTML": 1063,
       "CSS": 351,
@@ -1482,6 +1489,7 @@
       "5750161": "InvalidDN",
       "11675695": "Irraquated",
       "186186408": "JCLH-ETS",
+      "144159145": "Jake18236",
       "943031": "Jakilutra",
       "2058763": "Jay2645",
       "105767997": "Jimmy-Hendrix",
