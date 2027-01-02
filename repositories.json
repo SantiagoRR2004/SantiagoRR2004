@@ -284,36 +284,35 @@
       "114695520": "santipvz"
     }
   },
-  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
-    "stars": 2,
-    "forks": 3,
-    "issues": 29,
-    "userIssues": 28,
-    "pullRequests": 23,
-    "userPullRequests": 23,
-    "commits": 111,
-    "userCommits": 88,
+  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
+    "stars": 0,
+    "forks": 0,
+    "issues": 5,
+    "userIssues": 5,
+    "pullRequests": 53,
+    "userPullRequests": 53,
+    "commits": 355,
+    "userCommits": 87,
     "languages": {
-      "CSV": 796886,
-      "Python": 40926
+      "CSV": 176537,
+      "JSON": 109616,
+      "Python": 11855,
+      "Markdown": 925,
+      "Pip Requirements": 26
     },
     "contributors": {
-      "136504194": "AlexFM9",
-      "188308680": "AuriaTechnologies",
-      "150667448": "Barandelaa",
-      "127395820": "CarlosCarballido",
-      "176583568": "FuzzyVee",
-      "99903003": "Icey-the-dragon",
-      "147416187": "JoyBoy-IA",
-      "191855340": "Meiporu",
-      "62659701": "MiniX16",
-      "148537889": "Ventupentu",
+      "3085862": "MrSchism",
+      "965090": "Nephyrin",
+      "529930": "Plagman",
+      "76734632": "Sergiooo0",
       "65916846": "actions-user",
-      "87232687": "lcuasMr",
-      "236855679": "pablotavares05",
-      "114695520": "santipvz",
-      "73223067": "susoferreira",
-      "148789530": "tomasrial46"
+      "90837": "bgilmore",
+      "5363253": "casieber",
+      "55813982": "charleslvalve",
+      "582974": "danieljennings",
+      "41898282": "github-actions[bot]",
+      "24358216": "kisak-valve",
+      "49570952": "mikela-valve"
     }
   },
   "https://github.com/SantiagoRR2004/ABIA-RubiksCube": {
@@ -334,35 +333,36 @@
       "11855769": "danifg"
     }
   },
-  "https://github.com/SantiagoRR2004/Steam-TopSellers": {
-    "stars": 0,
-    "forks": 0,
-    "issues": 4,
-    "userIssues": 4,
-    "pullRequests": 50,
-    "userPullRequests": 50,
-    "commits": 351,
+  "https://github.com/SantiagoRR2004/LeagueOfLegends": {
+    "stars": 2,
+    "forks": 3,
+    "issues": 34,
+    "userIssues": 33,
+    "pullRequests": 26,
+    "userPullRequests": 26,
+    "commits": 103,
     "userCommits": 83,
     "languages": {
-      "CSV": 176537,
-      "JSON": 109616,
-      "Python": 11145,
-      "Markdown": 925,
-      "Pip Requirements": 26
+      "CSV": 797303,
+      "Python": 41957
     },
     "contributors": {
-      "3085862": "MrSchism",
-      "965090": "Nephyrin",
-      "529930": "Plagman",
-      "76734632": "Sergiooo0",
+      "136504194": "AlexFM9",
+      "188308680": "AuriaTechnologies",
+      "150667448": "Barandelaa",
+      "127395820": "CarlosCarballido",
+      "176583568": "FuzzyVee",
+      "99903003": "Icey-the-dragon",
+      "147416187": "JoyBoy-IA",
+      "191855340": "Meiporu",
+      "62659701": "MiniX16",
+      "148537889": "Ventupentu",
       "65916846": "actions-user",
-      "90837": "bgilmore",
-      "5363253": "casieber",
-      "55813982": "charleslvalve",
-      "582974": "danieljennings",
-      "41898282": "github-actions[bot]",
-      "24358216": "kisak-valve",
-      "49570952": "mikela-valve"
+      "87232687": "lcuasMr",
+      "236855679": "pablotavares05",
+      "114695520": "santipvz",
+      "73223067": "susoferreira",
+      "148789530": "tomasrial46"
     }
   },
   "https://github.com/SantiagoRR2004/LinkedinScraper": {
@@ -402,6 +402,21 @@
       "63560596": "labbenchstudios"
     }
   },
+  "https://github.com/SantiagoRR2004/SantiagoRR2004": {
+    "stars": 1,
+    "forks": 2,
+    "issues": 4,
+    "userIssues": 4,
+    "pullRequests": 5,
+    "userPullRequests": 5,
+    "commits": 75,
+    "userCommits": 75,
+    "languages": {
+      "Python": 23721,
+      "Shell": 2075
+    },
+    "contributors": {}
+  },
   "https://github.com/SantiagoRR2004/PLN": {
     "stars": 0,
     "forks": 0,
@@ -419,21 +434,6 @@
       "65916846": "actions-user",
       "19648816": "yeraidm"
     }
-  },
-  "https://github.com/SantiagoRR2004/SantiagoRR2004": {
-    "stars": 1,
-    "forks": 2,
-    "issues": 4,
-    "userIssues": 4,
-    "pullRequests": 5,
-    "userPullRequests": 5,
-    "commits": 74,
-    "userCommits": 74,
-    "languages": {
-      "Python": 23721,
-      "Shell": 2075
-    },
-    "contributors": {}
   },
   "https://github.com/SantiagoRR2004/WSEM": {
     "stars": 0,
@@ -910,10 +910,10 @@
   },
   "https://github.com/LucachuTW/CARDS-PokemonPocket-scrapper": {
     "stars": 47,
-    "forks": 10,
+    "forks": 11,
     "issues": 8,
     "userIssues": 7,
-    "pullRequests": 7,
+    "pullRequests": 10,
     "userPullRequests": 4,
     "commits": 74,
     "userCommits": 26,
@@ -1251,7 +1251,7 @@
     "forks": 0,
     "issues": 1,
     "userIssues": 1,
-    "pullRequests": 4,
+    "pullRequests": 5,
     "userPullRequests": 3,
     "commits": 15,
     "userCommits": 6,
@@ -1284,8 +1284,8 @@
     }
   },
   "https://github.com/hsahovic/poke-env": {
-    "stars": 548,
-    "forks": 147,
+    "stars": 549,
+    "forks": 148,
     "issues": 292,
     "userIssues": 5,
     "pullRequests": 684,
@@ -1364,17 +1364,17 @@
     "contributors": {}
   },
   "https://github.com/smogon/pokemon-showdown": {
-    "stars": 6122,
-    "forks": 3662,
+    "stars": 6124,
+    "forks": 3664,
     "issues": 863,
     "userIssues": 2,
-    "pullRequests": 11595,
+    "pullRequests": 11605,
     "userPullRequests": 1,
-    "commits": 29299,
+    "commits": 29311,
     "userCommits": 1,
     "languages": {
-      "TypeScript": 37107058,
-      "JavaScript": 1763056,
+      "TypeScript": 37106592,
+      "JavaScript": 1764482,
       "Python": 1109,
       "HTML": 1063,
       "CSS": 351,
@@ -1488,7 +1488,6 @@
       "102001461": "InkyDarkBird",
       "5750161": "InvalidDN",
       "11675695": "Irraquated",
-      "186186408": "JCLH-ETS",
       "144159145": "Jake18236",
       "943031": "Jakilutra",
       "2058763": "Jay2645",
@@ -1639,6 +1638,7 @@
       "11198349": "iceblinkluck",
       "221444309": "iforgetwhyimhere",
       "79044321": "im-tofa",
+      "168576029": "influxtion",
       "26339447": "iscke",
       "15915901": "ivanlonel",
       "5503625": "jas61292",
@@ -1675,6 +1675,7 @@
       "1301304": "patrickroberts",
       "44099555": "pauliwag",
       "4651723": "piiiikachuuu",
+      "237343552": "pixcelemusic",
       "22734086": "pokemonvortex",
       "202991263": "prunyy",
       "21160928": "pyuk-bot",
